@@ -1067,6 +1067,17 @@
    "weight": 0.3,
    "src": "https://www.newspim.com/news/view/20261126000288",
    "catalyst": "spacex_fcc"
+  },
+  {
+   "date": "2026-11-30",
+   "themes": [
+    "증권"
+   ],
+   "kind": "정책",
+   "what": "증안펀드 10.76조 약정액 납입(캐피털콜) 결정, 30일 금융위 긴급점검회의에서 확정·발표 예정, 5대 금융 출자 2배 확대 검토",
+   "weight": 0.5,
+   "src": "https://www.fnnews.com/news/202611291956279906",
+   "catalyst": "stab_fund"
   }
  ]
 }
