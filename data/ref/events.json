@@ -1078,6 +1078,39 @@
    "weight": 0.5,
    "src": "https://www.fnnews.com/news/202611291956279906",
    "catalyst": "stab_fund"
+  },
+  {
+   "date": "2026-12-01",
+   "themes": [
+    "증권"
+   ],
+   "kind": "정책",
+   "what": "금융위 긴급점검회의: 증안펀드 10.7조 납입 개시·규모 확대(20조 처방) 의결 — 11/30 장중 발표, 연속",
+   "weight": 0.5,
+   "src": "https://www.khan.co.kr/article/202611301058001",
+   "catalyst": "stab_fund"
+  },
+  {
+   "date": "2026-12-01",
+   "themes": [
+    "우주항공"
+   ],
+   "kind": "해외 사건",
+   "what": "테슬라-스페이스X 합병 가능성 재부각, CLSA 목표가 상향(합병 '사실상 불가피')",
+   "weight": 0.3,
+   "src": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04145926645650968",
+   "catalyst": "tsla_spcx"
+  },
+  {
+   "date": "2026-12-01",
+   "themes": [
+    "제약·바이오"
+   ],
+   "kind": "해외 사건",
+   "what": "美 서밋 테라퓨틱스, 폐암 임상 데이터 호조에 +67%",
+   "weight": 0.3,
+   "src": "https://www.post-gazette.com/business/personal-finance/stock-market-today-november-30-2026-YMHUFZWPLBYIFXPWILGVIQ7TV4/",
+   "catalyst": "summit_lung"
   }
  ]
 }
