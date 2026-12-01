@@ -1111,6 +1111,29 @@
    "weight": 0.3,
    "src": "https://www.post-gazette.com/business/personal-finance/stock-market-today-november-30-2026-YMHUFZWPLBYIFXPWILGVIQ7TV4/",
    "catalyst": "summit_lung"
+  },
+  {
+   "date": "2026-12-02",
+   "themes": [
+    "반도체",
+    "반도체 소부장"
+   ],
+   "kind": "해외 사건",
+   "what": "트럼프, 美 정부 엔비디아 지분 인수 언급 보도 → 엔비디아 +2.7%, AMD +8.4%·마이크론 +6%·브로드컴 +5.4% 반도체 랠리",
+   "weight": 0.3,
+   "src": "https://www.g-enews.com/article/Securities/2026/12/202612020630349579e250e8e188_1",
+   "catalyst": "nvda_stake"
+  },
+  {
+   "date": "2026-12-02",
+   "themes": [
+    "보안"
+   ],
+   "kind": "대형 사건",
+   "what": "금융권 잇단 해킹·개인정보 유출 피해 확대 연속(12/1 보안주 강세)",
+   "weight": 0.3,
+   "src": "https://www.newspim.com/news/view/20261201000358",
+   "catalyst": "hacking"
   }
  ]
 }
