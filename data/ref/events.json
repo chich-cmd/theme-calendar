@@ -1146,6 +1146,29 @@
    "weight": 0,
    "src": "https://www.fnnews.com/news/202612021026576323",
    "catalyst": "baaja"
+  },
+  {
+   "date": "2026-12-03",
+   "themes": [
+    "보안"
+   ],
+   "kind": "대형 사건",
+   "what": "한국거래소까지 해킹 피해 보도 — 금융권 해킹 연속",
+   "weight": 0.3,
+   "src": "https://seoul.co.kr/news/economy/2026/12/01/20261201031004",
+   "catalyst": "hacking"
+  },
+  {
+   "date": "2026-12-03",
+   "themes": [
+    "전력기기·전선",
+    "원전·에너지"
+   ],
+   "kind": "정책",
+   "what": "美 하원 에너지 인허가 단축법(249:176) 통과 연속 — 상원 처리·트럼프 서명 기대",
+   "weight": 0.5,
+   "src": "https://supple.kr/news/cmx5p5lkt0sysqv7ig53zcpyk",
+   "catalyst": "baaja"
   }
  ]
 }
