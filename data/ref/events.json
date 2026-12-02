@@ -1134,6 +1134,18 @@
    "weight": 0.3,
    "src": "https://www.newspim.com/news/view/20261201000358",
    "catalyst": "hacking"
+  },
+  {
+   "date": "2026-12-02",
+   "themes": [
+    "전력기기·전선",
+    "원전·에너지"
+   ],
+   "kind": "정책",
+   "what": "(사후 기록) 美 하원, 전력망·발전소 인허가 단축 법안(BAAJA) 통과(현지 1일) → 전력기기·전선 상한가 속출, 주도",
+   "weight": 0,
+   "src": "https://www.fnnews.com/news/202612021026576323",
+   "catalyst": "baaja"
   }
  ]
 }
