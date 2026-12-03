@@ -1,0 +1,454 @@
+{
+ "date": "2026-12-04",
+ "status": "open",
+ "source": "naver-finance",
+ "time": "08:31",
+ "base_day": "2026-12-03",
+ "rule": "NXT 프리마켓 가격이 전 거래일 KRX 종가 대비 3.0% 이상",
+ "sessions": {
+  "PRE_MARKET": 602
+ },
+ "traded": 602,
+ "stocks": [
+  {
+   "code": "065350",
+   "name": "신성델타테크",
+   "market": "KOSDAQ",
+   "base": 32750.0,
+   "price": 42500.0,
+   "chg": 29.77,
+   "eok": 451.7,
+   "vol": 1149838.0
+  },
+  {
+   "code": "416180",
+   "name": "신성에스티",
+   "market": "KOSDAQ",
+   "base": 21250.0,
+   "price": 26800.0,
+   "chg": 26.12,
+   "eok": 70.9,
+   "vol": 272728.0
+  },
+  {
+   "code": "002240",
+   "name": "고려제강",
+   "market": "KOSPI",
+   "base": 15300.0,
+   "price": 18020.0,
+   "chg": 17.78,
+   "eok": 150.6,
+   "vol": 865739.0
+  },
+  {
+   "code": "052400",
+   "name": "코나아이",
+   "market": "KOSDAQ",
+   "base": 25150.0,
+   "price": 29600.0,
+   "chg": 17.69,
+   "eok": 595.7,
+   "vol": 2042619.0
+  },
+  {
+   "code": "488900",
+   "name": "비츠로넥스텍",
+   "market": "KOSDAQ",
+   "base": 9500.0,
+   "price": 10910.0,
+   "chg": 14.84,
+   "eok": 69.9,
+   "vol": 668723.0
+  },
+  {
+   "code": "124500",
+   "name": "아이티센글로벌",
+   "market": "KOSDAQ",
+   "base": 22000.0,
+   "price": 24950.0,
+   "chg": 13.41,
+   "eok": 254.9,
+   "vol": 1020704.0
+  },
+  {
+   "code": "108860",
+   "name": "셀바스AI",
+   "market": "KOSDAQ",
+   "base": 8020.0,
+   "price": 8820.0,
+   "chg": 9.98,
+   "eok": 127.4,
+   "vol": 1448904.0
+  },
+  {
+   "code": "030520",
+   "name": "한컴",
+   "market": "KOSDAQ",
+   "base": 17250.0,
+   "price": 18540.0,
+   "chg": 7.48,
+   "eok": 296.8,
+   "vol": 1559732.0
+  },
+  {
+   "code": "018260",
+   "name": "삼성에스디에스",
+   "market": "KOSPI",
+   "base": 233500.0,
+   "price": 248000.0,
+   "chg": 6.21,
+   "eok": 319.7,
+   "vol": 129959.0
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "market": "KOSPI",
+   "base": 194700.0,
+   "price": 206500.0,
+   "chg": 6.06,
+   "eok": 3733.1,
+   "vol": 1800272.0
+  },
+  {
+   "code": "200880",
+   "name": "서연이화",
+   "market": "KOSPI",
+   "base": 8810.0,
+   "price": 9330.0,
+   "chg": 5.9,
+   "eok": 4.1,
+   "vol": 44266.0
+  },
+  {
+   "code": "052690",
+   "name": "한전기술",
+   "market": "KOSPI",
+   "base": 82100.0,
+   "price": 86700.0,
+   "chg": 5.6,
+   "eok": 293.1,
+   "vol": 328585.0
+  },
+  {
+   "code": "089970",
+   "name": "브이엠",
+   "market": "KOSDAQ",
+   "base": 39550.0,
+   "price": 41750.0,
+   "chg": 5.56,
+   "eok": 95.9,
+   "vol": 229028.0
+  },
+  {
+   "code": "005380",
+   "name": "현대차",
+   "market": "KOSPI",
+   "base": 281000.0,
+   "price": 296500.0,
+   "chg": 5.52,
+   "eok": 804.4,
+   "vol": 275585.0
+  },
+  {
+   "code": "101360",
+   "name": "에코앤드림",
+   "market": "KOSDAQ",
+   "base": 8290.0,
+   "price": 8740.0,
+   "chg": 5.43,
+   "eok": 5.7,
+   "vol": 64682.0
+  },
+  {
+   "code": "051910",
+   "name": "LG화학",
+   "market": "KOSPI",
+   "base": 221500.0,
+   "price": 233500.0,
+   "chg": 5.42,
+   "eok": 10.8,
+   "vol": 4603.0
+  },
+  {
+   "code": "009900",
+   "name": "명신산업",
+   "market": "KOSPI",
+   "base": 6530.0,
+   "price": 6880.0,
+   "chg": 5.36,
+   "eok": 25.0,
+   "vol": 360387.0
+  },
+  {
+   "code": "131290",
+   "name": "티에스이",
+   "market": "KOSDAQ",
+   "base": 181300.0,
+   "price": 190700.0,
+   "chg": 5.18,
+   "eok": 61.1,
+   "vol": 32011.0
+  },
+  {
+   "code": "168360",
+   "name": "펨트론",
+   "market": "KOSDAQ",
+   "base": 8120.0,
+   "price": 8510.0,
+   "chg": 4.8,
+   "eok": 27.3,
+   "vol": 311789.0
+  },
+  {
+   "code": "047050",
+   "name": "포스코인터내셔널",
+   "market": "KOSPI",
+   "base": 49300.0,
+   "price": 51600.0,
+   "chg": 4.67,
+   "eok": 15.9,
+   "vol": 30932.0
+  },
+  {
+   "code": "084850",
+   "name": "아이티엠반도체",
+   "market": "KOSDAQ",
+   "base": 6690.0,
+   "price": 6980.0,
+   "chg": 4.33,
+   "eok": 10.6,
+   "vol": 148613.0
+  },
+  {
+   "code": "012330",
+   "name": "현대모비스",
+   "market": "KOSPI",
+   "base": 356000.0,
+   "price": 371000.0,
+   "chg": 4.21,
+   "eok": 267.8,
+   "vol": 72886.0
+  },
+  {
+   "code": "032350",
+   "name": "롯데관광개발",
+   "market": "KOSPI",
+   "base": 8660.0,
+   "price": 9020.0,
+   "chg": 4.16,
+   "eok": 9.9,
+   "vol": 110064.0
+  },
+  {
+   "code": "307950",
+   "name": "현대오토에버",
+   "market": "KOSPI",
+   "base": 415500.0,
+   "price": 432500.0,
+   "chg": 4.09,
+   "eok": 144.5,
+   "vol": 34142.0
+  },
+  {
+   "code": "127120",
+   "name": "제이에스링크",
+   "market": "KOSDAQ",
+   "base": 22100.0,
+   "price": 23000.0,
+   "chg": 4.07,
+   "eok": 4.9,
+   "vol": 21413.0
+  },
+  {
+   "code": "015750",
+   "name": "성우하이텍",
+   "market": "KOSDAQ",
+   "base": 5300.0,
+   "price": 5510.0,
+   "chg": 3.96,
+   "eok": 5.7,
+   "vol": 103852.0
+  },
+  {
+   "code": "005850",
+   "name": "에스엘",
+   "market": "KOSPI",
+   "base": 40700.0,
+   "price": 42300.0,
+   "chg": 3.93,
+   "eok": 4.9,
+   "vol": 11786.0
+  },
+  {
+   "code": "022100",
+   "name": "포스코DX",
+   "market": "KOSPI",
+   "base": 23350.0,
+   "price": 24250.0,
+   "chg": 3.85,
+   "eok": 39.7,
+   "vol": 163863.0
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "market": "KOSPI",
+   "base": 1339000.0,
+   "price": 1389000.0,
+   "chg": 3.73,
+   "eok": 5471.7,
+   "vol": 391821.0
+  },
+  {
+   "code": "046890",
+   "name": "서울반도체",
+   "market": "KOSDAQ",
+   "base": 8650.0,
+   "price": 8970.0,
+   "chg": 3.7,
+   "eok": 80.2,
+   "vol": 877229.0
+  },
+  {
+   "code": "304100",
+   "name": "솔트룩스",
+   "market": "KOSDAQ",
+   "base": 13130.0,
+   "price": 13580.0,
+   "chg": 3.43,
+   "eok": 14.5,
+   "vol": 106303.0
+  },
+  {
+   "code": "084010",
+   "name": "대한제강",
+   "market": "KOSPI",
+   "base": 7820.0,
+   "price": 8080.0,
+   "chg": 3.32,
+   "eok": 6.8,
+   "vol": 83486.0
+  },
+  {
+   "code": "009150",
+   "name": "삼성전기",
+   "market": "KOSPI",
+   "base": 1071000.0,
+   "price": 1106000.0,
+   "chg": 3.27,
+   "eok": 1879.8,
+   "vol": 168361.0
+  },
+  {
+   "code": "003240",
+   "name": "태광산업",
+   "market": "KOSPI",
+   "base": 866000.0,
+   "price": 894000.0,
+   "chg": 3.23,
+   "eok": 0.5,
+   "vol": 51.0
+  },
+  {
+   "code": "402030",
+   "name": "코난테크놀로지",
+   "market": "KOSDAQ",
+   "base": 11780.0,
+   "price": 12150.0,
+   "chg": 3.14,
+   "eok": 8.5,
+   "vol": 68452.0
+  },
+  {
+   "code": "032190",
+   "name": "다우데이타",
+   "market": "KOSDAQ",
+   "base": 17280.0,
+   "price": 17820.0,
+   "chg": 3.12,
+   "eok": 4.5,
+   "vol": 24896.0
+  },
+  {
+   "code": "319660",
+   "name": "피에스케이",
+   "market": "KOSDAQ",
+   "base": 93100.0,
+   "price": 96000.0,
+   "chg": 3.11,
+   "eok": 38.3,
+   "vol": 39627.0
+  },
+  {
+   "code": "004490",
+   "name": "세방전지",
+   "market": "KOSPI",
+   "base": 45450.0,
+   "price": 46850.0,
+   "chg": 3.08,
+   "eok": 4.5,
+   "vol": 9686.0
+  },
+  {
+   "code": "008060",
+   "name": "대덕",
+   "market": "KOSPI",
+   "base": 14080.0,
+   "price": 14510.0,
+   "chg": 3.05,
+   "eok": 0.7,
+   "vol": 4469.0
+  },
+  {
+   "code": "002030",
+   "name": "아세아",
+   "market": "KOSPI",
+   "base": 180900.0,
+   "price": 186400.0,
+   "chg": 3.04,
+   "eok": 0.0,
+   "vol": 9.0
+  },
+  {
+   "code": "000270",
+   "name": "기아",
+   "market": "KOSPI",
+   "base": 98900.0,
+   "price": 101900.0,
+   "chg": 3.03,
+   "eok": 106.7,
+   "vol": 105592.0
+  }
+ ],
+ "down": [],
+ "sample": {
+  "tradingSessionType": "PRE_MARKET",
+  "overMarketStatus": "OPEN",
+  "overPrice": "610,000",
+  "openPrice": "612,000",
+  "highPrice": "630,000",
+  "lowPrice": "604,000",
+  "compareToPreviousPrice": {
+   "code": "2",
+   "text": "상승",
+   "name": "RISING"
+  },
+  "compareToPreviousClosePrice": "18,000",
+  "fluctuationsRatio": "3.04",
+  "localTradedAt": "2026-12-04T08:30:48.183351+09:00",
+  "tradeStopType": {
+   "code": "1",
+   "text": "운영.Trading",
+   "name": "TRADING"
+  },
+  "tradableStatus": "tradable",
+  "tradableStatusCode": "ok",
+  "tradableStatusUpdatedAt": "2026-12-04T07:10:18.584+09:00",
+  "accumulatedTradingVolume": "64,446",
+  "accumulatedTradingValue": "400억",
+  "accumulatedTradingVolumeRaw": "64446",
+  "accumulatedTradingValueRaw": "40014000000"
+ },
+ "generatedAt": "2026-12-04T08:31:46+09:00"
+}
