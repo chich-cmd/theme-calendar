@@ -1169,6 +1169,18 @@
    "weight": 0.5,
    "src": "https://supple.kr/news/cmx5p5lkt0sysqv7ig53zcpyk",
    "catalyst": "baaja"
+  },
+  {
+   "date": "2026-12-04",
+   "themes": [
+    "보안",
+    "양자컴퓨터"
+   ],
+   "kind": "정책",
+   "what": "美 정부 양자내성암호(PQC) 전환 권고 + 구글·MS·애플·오픈AI 공동성명 '전환 서두르자'(12/3) — EU 의무화 추진에 이어",
+   "weight": 0.5,
+   "src": "https://www.ddaily.co.kr/page/view/2026120314505183013",
+   "catalyst": "pqc"
   }
  ]
 }
