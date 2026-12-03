@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:05:12+09:00",
+ "updated": "2026-12-04T07:01:24+09:00",
  "gainers": [
   {
    "sym": "NTSK",
@@ -26,16 +26,16 @@
    "cap_b": 45.6
   },
   {
-   "sym": "LSCC",
-   "name": "Lattice Semiconductor Corporati",
-   "chg": 18.09,
-   "cap_b": 20.5
-  },
-  {
    "sym": "FFIV",
    "name": "F5, Inc.",
    "chg": 18.14,
    "cap_b": 22.3
+  },
+  {
+   "sym": "LSCC",
+   "name": "Lattice Semiconductor Corporati",
+   "chg": 18.09,
+   "cap_b": 20.5
   },
   {
    "sym": "SAIL",
@@ -46,8 +46,8 @@
   {
    "sym": "RBRK",
    "name": "Rubrik, Inc.",
-   "chg": 16.5,
-   "cap_b": 24.5
+   "chg": 16.4,
+   "cap_b": 24.4
   },
   {
    "sym": "RGTI",
@@ -74,12 +74,6 @@
    "cap_b": 379.2
   },
   {
-   "sym": "QBTS",
-   "name": "D-Wave Quantum Inc.",
-   "chg": 13.43,
-   "cap_b": 4.0
-  },
-  {
    "sym": "LYCA",
    "name": "Lycia Therapeutics, Inc.",
    "chg": 13.62,
@@ -92,9 +86,15 @@
    "cap_b": 279.9
   },
   {
+   "sym": "QBTS",
+   "name": "D-Wave Quantum Inc.",
+   "chg": 13.43,
+   "cap_b": 4.0
+  },
+  {
    "sym": "NET",
    "name": "Cloudflare, Inc.",
-   "chg": 13.24,
+   "chg": 13.23,
    "cap_b": 133.9
   },
   {
@@ -110,12 +110,6 @@
    "cap_b": 7.1
   },
   {
-   "sym": "TENB",
-   "name": "Tenable Holdings, Inc.",
-   "chg": 12.19,
-   "cap_b": 5.8
-  },
-  {
    "sym": "SNDK",
    "name": "Sandisk Corporation",
    "chg": 12.27,
@@ -128,9 +122,15 @@
    "cap_b": 33.6
   },
   {
+   "sym": "TENB",
+   "name": "Tenable Holdings, Inc.",
+   "chg": 12.19,
+   "cap_b": 5.8
+  },
+  {
    "sym": "BAH",
    "name": "Booz Allen Hamilton Holding Cor",
-   "chg": 11.37,
+   "chg": 11.34,
    "cap_b": 11.6
   },
   {
@@ -154,7 +154,7 @@
   {
    "sym": "INFQ",
    "name": "Infleqtion, Inc.",
-   "chg": 10.13,
+   "chg": 10.02,
    "cap_b": 2.3
   },
   {
@@ -172,8 +172,8 @@
   {
    "sym": "IBM",
    "name": "International Business Machines",
-   "chg": 8.79,
-   "cap_b": 259.8
+   "chg": 8.71,
+   "cap_b": 259.6
   },
   {
    "sym": "FSLY",
@@ -194,16 +194,16 @@
    "cap_b": 2.6
   },
   {
-   "sym": "CRS",
-   "name": "Carpenter Technology Corporatio",
-   "chg": 8.36,
-   "cap_b": 16.0
-  },
-  {
    "sym": "CHKP",
    "name": "Check Point Software Technologi",
    "chg": 8.3,
    "cap_b": 18.0
+  },
+  {
+   "sym": "TAC",
+   "name": "TransAlta Corporation",
+   "chg": 8.29,
+   "cap_b": 4.7
   },
   {
    "sym": "ANT",
@@ -212,16 +212,22 @@
    "cap_b": 1617.9
   },
   {
+   "sym": "CRS",
+   "name": "Carpenter Technology Corporatio",
+   "chg": 8.27,
+   "cap_b": 15.9
+  },
+  {
    "sym": "MCHP",
    "name": "Microchip Technology Incorporat",
    "chg": 8.09,
    "cap_b": 36.4
   },
   {
-   "sym": "TAC",
-   "name": "TransAlta Corporation",
-   "chg": 8.29,
-   "cap_b": 4.7
+   "sym": "CSCO",
+   "name": "Cisco Systems, Inc.",
+   "chg": 7.51,
+   "cap_b": 430.0
   },
   {
    "sym": "CVLT",
@@ -234,19 +240,13 @@
    "name": "AXT Inc",
    "chg": 7.51,
    "cap_b": 2.7
-  },
-  {
-   "sym": "ALNY",
-   "name": "Alnylam Pharmaceuticals, Inc.",
-   "chg": 7.46,
-   "cap_b": 23.7
   }
  ],
  "losers": [
   {
    "sym": "VSXY",
    "name": "Victorias Secret & Co.",
-   "chg": -28.28,
+   "chg": -28.32,
    "cap_b": 5.5
   },
   {
@@ -264,7 +264,7 @@
   {
    "sym": "BLSH",
    "name": "Bullish",
-   "chg": -12.56,
+   "chg": -12.66,
    "cap_b": 2.6
   },
   {
@@ -282,7 +282,7 @@
   {
    "sym": "CRCL",
    "name": "Circle Internet Group, Inc.",
-   "chg": -9.53,
+   "chg": -9.49,
    "cap_b": 11.7
   },
   {
@@ -310,6 +310,12 @@
    "cap_b": 4.0
   },
   {
+   "sym": "NLST",
+   "name": "Netlist, Inc. Common Stock",
+   "chg": -7.43,
+   "cap_b": 2.1
+  },
+  {
    "sym": "DSGX",
    "name": "The Descartes Systems Group Inc",
    "chg": -7.3,
@@ -318,7 +324,7 @@
   {
    "sym": "CUBI",
    "name": "Customers Bancorp, Inc",
-   "chg": -7.28,
+   "chg": -7.2,
    "cap_b": 2.4
   },
   {
@@ -330,13 +336,13 @@
   {
    "sym": "UNF",
    "name": "Unifirst Corporation",
-   "chg": -7.07,
+   "chg": -7.06,
    "cap_b": 3.6
   },
   {
    "sym": "BHVN",
    "name": "Biohaven Ltd.",
-   "chg": -6.95,
+   "chg": -6.78,
    "cap_b": 2.2
   },
   {
@@ -348,14 +354,8 @@
   {
    "sym": "MUR",
    "name": "Murphy Oil Corporation",
-   "chg": -6.56,
+   "chg": -6.54,
    "cap_b": 4.5
-  },
-  {
-   "sym": "PURR",
-   "name": "Hyperliquid Strategies Inc",
-   "chg": -6.36,
-   "cap_b": 2.1
   },
   {
    "sym": "CPRT",
@@ -394,18 +394,18 @@
    "chg": 11.32
   },
   {
-   "sym": "BTC-USD",
-   "name": "비트코인",
-   "group": "디지털자산",
-   "date": "2026-12-03",
-   "chg": -11.29
-  },
-  {
    "sym": "COIN",
    "name": "코인베이스",
    "group": "디지털자산",
    "date": "2026-12-03",
    "chg": -9.92
+  },
+  {
+   "sym": "BTC-USD",
+   "name": "비트코인",
+   "group": "디지털자산",
+   "date": "2026-12-03",
+   "chg": -8.53
   },
   {
    "sym": "CIBR",
@@ -461,14 +461,14 @@
    "name": "코히런트",
    "group": "광통신",
    "date": "2026-12-03",
-   "chg": 3.64
+   "chg": 3.61
   },
   {
    "sym": "NOC",
    "name": "노스롭그루먼",
    "group": "방산",
    "date": "2026-12-03",
-   "chg": 3.57
+   "chg": 3.54
   },
   {
    "sym": "GLW",
@@ -482,7 +482,7 @@
    "name": "WTI",
    "group": "정유·화학",
    "date": "2026-12-03",
-   "chg": -3.22
+   "chg": -3.07
   }
  ]
 }
