@@ -1181,6 +1181,17 @@
    "weight": 0.5,
    "src": "https://www.ddaily.co.kr/page/view/2026120314505183013",
    "catalyst": "pqc"
+  },
+  {
+   "date": "2026-12-07",
+   "themes": [
+    "보안"
+   ],
+   "kind": "대형 사건",
+   "what": "주말 공소청 직원 사이트 해킹(1만3,927명 유출)·웅진씽크빅 해킹(고객 자녀 정보) — 해킹 연속 + 美 증시 급락 속 보안주 선방",
+   "weight": 0.3,
+   "src": "https://www.dailysecu.com/news/articleView.html?idxno=210009",
+   "catalyst": "hacking"
   }
  ]
 }
