@@ -1192,6 +1192,19 @@
    "weight": 0.3,
    "src": "https://www.dailysecu.com/news/articleView.html?idxno=210009",
    "catalyst": "hacking"
+  },
+  {
+   "date": "2026-12-08",
+   "themes": [
+    "보안",
+    "양자컴퓨터",
+    "디지털자산"
+   ],
+   "kind": "정책",
+   "what": "정부, 양자내성암호(PQC) 전환 시점 4년 앞당겨 추진(12/7 저녁 보도) — AI발 암호체계 위협 대응",
+   "weight": 0.5,
+   "src": "https://view.asiae.co.kr/article/2026120718462316598",
+   "catalyst": "kr_pqc"
   }
  ]
 }
