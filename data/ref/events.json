@@ -1205,6 +1205,28 @@
    "weight": 0.5,
    "src": "https://view.asiae.co.kr/article/2026120718462316598",
    "catalyst": "kr_pqc"
+  },
+  {
+   "date": "2026-12-07",
+   "themes": [
+    "보안"
+   ],
+   "kind": "대형 사건",
+   "what": "(사후 기록) LG에너지솔루션 랜섬웨어 추정 공격(12/6 새벽) — 6개국 15개 공장 가동 중단",
+   "weight": 0,
+   "src": "https://www.sidae.com/article/2026120810343259249",
+   "catalyst": "lges_hack"
+  },
+  {
+   "date": "2026-12-09",
+   "themes": [
+    "보안"
+   ],
+   "kind": "대형 사건",
+   "what": "LG엔솔 해킹 공장 중단 여파 연속 — '전략산업 마비시킨 해킹' 사이버안보 재정비 요구(사설), 원전 보안 우려",
+   "weight": 0.6,
+   "src": "https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/09/20261209027002",
+   "catalyst": "lges_hack"
   }
  ]
 }
