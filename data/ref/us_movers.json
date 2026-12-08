@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:01:26+09:00",
+ "updated": "2026-12-08T16:11:59+09:00",
  "gainers": [
   {
    "sym": "AGXI",
@@ -152,16 +152,16 @@
    "cap_b": 2.1
   },
   {
+   "sym": "SCGLY",
+   "name": "Societe Generale",
+   "chg": 4.49,
+   "cap_b": 55.0
+  },
+  {
    "sym": "LPG",
    "name": "Dorian LPG Ltd.",
    "chg": 4.46,
    "cap_b": 2.1
-  },
-  {
-   "sym": "SCGLY",
-   "name": "Societe Generale",
-   "chg": 4.42,
-   "cap_b": 55.0
   },
   {
    "sym": "FRO",
