@@ -1227,6 +1227,17 @@
    "weight": 0.6,
    "src": "https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/09/20261209027002",
    "catalyst": "lges_hack"
+  },
+  {
+   "date": "2026-12-10",
+   "themes": [
+    "보안"
+   ],
+   "kind": "해외 사건",
+   "what": "美 FBI 'AI 해킹, 수개월 걸리던 공격 3시간이면 끝' 경고(12/9) + 행안부 지자체 정보보호 투자 확대 논의",
+   "weight": 0.3,
+   "src": "https://www.newspim.com/news/view/20261209001252",
+   "catalyst": "ai_hack"
   }
  ]
 }
