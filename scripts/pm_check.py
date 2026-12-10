@@ -105,7 +105,10 @@ def main():
     cand = conf + fresh
     rank = {n: i for i, n in enumerate(preds)}
     cand.sort(key=lambda n: (-len(groups[n]), rank.get(n, 99)))
-    pm["revised"] = (cand + [n for n in preds if n not in cand])[:5]
+    full = cand + [n for n in preds if n not in cand]
+    # 12/11 사용자 결정: 07시 상위 2개는 고정, 3위부터 프리마켓 수정 순(대입 47거래일 40% vs 이전 방식 35%)
+    keep = preds[:2]
+    pm["revised"] = (keep + [n for n in full if n not in keep])[:5]
     # 10/27 복기: 08:45 이후 늦게 돈 점검(08:55 등)이 수정 예측을 바꿔 맞던 테마가 빠졌다(10/26 의료AI, 10/27 2차전지)
     #   → 08:45 이전 점검 결과가 있으면 수정 예측은 그대로 두고, 늦은 결과는 late 로만 남긴다
     old = doc["pre"].get("pm") or {}
