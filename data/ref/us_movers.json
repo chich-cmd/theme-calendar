@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:01:16+09:00",
+ "updated": "2026-12-10T18:51:52+09:00",
  "gainers": [
   {
    "sym": "MBX",
@@ -152,16 +152,16 @@
    "cap_b": 6.9
   },
   {
-   "sym": "COIN",
-   "name": "Coinbase Global, Inc.",
-   "chg": 8.84,
-   "cap_b": 28.4
-  },
-  {
    "sym": "MSTR",
    "name": "Strategy Inc",
    "chg": 8.85,
    "cap_b": 30.1
+  },
+  {
+   "sym": "COIN",
+   "name": "Coinbase Global, Inc.",
+   "chg": 8.84,
+   "cap_b": 28.4
   },
   {
    "sym": "NU",
@@ -390,8 +390,8 @@
    "sym": "BTC-USD",
    "name": "비트코인",
    "group": "디지털자산",
-   "date": "2026-12-09",
-   "chg": 5.74
+   "date": "2026-12-10",
+   "chg": -5.08
   },
   {
    "sym": "FTNT",
