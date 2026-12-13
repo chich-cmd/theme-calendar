@@ -1238,6 +1238,19 @@
    "weight": 0.3,
    "src": "https://www.newspim.com/news/view/20261209001252",
    "catalyst": "ai_hack"
+  },
+  {
+   "date": "2026-12-14",
+   "themes": [
+    "보안",
+    "양자컴퓨터",
+    "디지털자산"
+   ],
+   "kind": "정책",
+   "what": "빅테크 암호체계(PQC) 전환 급물살·국내 보안주 거래 집중 (12/13 주말 보도) — PQC 연속",
+   "weight": 0.5,
+   "src": "https://www.fnnews.com/news/202612131830555442",
+   "catalyst": "pqc"
   }
  ]
 }
