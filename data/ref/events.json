@@ -1251,6 +1251,17 @@
    "weight": 0.5,
    "src": "https://www.fnnews.com/news/202612131830555442",
    "catalyst": "pqc"
+  },
+  {
+   "date": "2026-12-15",
+   "themes": [
+    "보안"
+   ],
+   "kind": "해외 사건",
+   "what": "로이터: 나사·美 에너지부 등 정부기관 약 80곳 AI 해킹 피해",
+   "weight": 0.3,
+   "src": "https://www.blockmedia.co.kr/archives/1178934",
+   "catalyst": "us_gov_ai_hack"
   }
  ]
 }
