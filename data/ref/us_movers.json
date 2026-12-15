@@ -1,432 +1,411 @@
 {
- "updated": "2026-12-15T07:01:20+09:00",
+ "updated": "2026-12-16T00:33:36+09:00",
  "gainers": [
   {
-   "sym": "BRVE",
-   "name": "Braveheart Bio, Inc.",
-   "chg": 24.45,
-   "cap_b": 2.8
+   "sym": "RLAY",
+   "name": "Relay Therapeutics, Inc.",
+   "chg": 16.78,
+   "cap_b": 5.1
+  },
+  {
+   "sym": "MANE",
+   "name": "Veradermics, Incorporated",
+   "chg": 11.37,
+   "cap_b": 6.1
+  },
+  {
+   "sym": "ORCL",
+   "name": "Oracle Corporation",
+   "chg": 9.27,
+   "cap_b": 335.9
+  },
+  {
+   "sym": "ABVX",
+   "name": "Abivax SA",
+   "chg": 8.97,
+   "cap_b": 6.8
+  },
+  {
+   "sym": "NET",
+   "name": "Cloudflare, Inc.",
+   "chg": 7.74,
+   "cap_b": 120.3
+  },
+  {
+   "sym": "HSAI",
+   "name": "Hesai Group",
+   "chg": 7.99,
+   "cap_b": 2.3
+  },
+  {
+   "sym": "KOD",
+   "name": "Kodiak Sciences Inc",
+   "chg": 6.72,
+   "cap_b": 8.3
   },
   {
    "sym": "IQMX",
    "name": "IQM Quantum Computers Oyj",
-   "chg": 20.19,
-   "cap_b": 2.3
+   "chg": 6.56,
+   "cap_b": 2.4
   },
   {
-   "sym": "ORKA",
-   "name": "Oruka Therapeutics, Inc.",
-   "chg": 16.26,
-   "cap_b": 7.4
-  },
-  {
-   "sym": "MAAS",
-   "name": "Maase Inc.",
-   "chg": 12.92,
-   "cap_b": 7.6
-  },
-  {
-   "sym": "PRM",
-   "name": "Perimeter Group Inc.",
-   "chg": 11.5,
-   "cap_b": 5.2
-  },
-  {
-   "sym": "XE",
-   "name": "X-Energy, Inc.",
-   "chg": 10.3,
-   "cap_b": 3.5
-  },
-  {
-   "sym": "COAG",
-   "name": "Hemab Therapeutics Holdings, In",
-   "chg": 9.66,
-   "cap_b": 2.2
-  },
-  {
-   "sym": "SKYD",
-   "name": "Skydance Corporation",
-   "chg": 9.63,
-   "cap_b": 39.0
-  },
-  {
-   "sym": "LQDA",
-   "name": "Liquidia Corporation",
-   "chg": 8.22,
-   "cap_b": 5.9
-  },
-  {
-   "sym": "LNC",
-   "name": "Lincoln National Corporation",
-   "chg": 7.36,
-   "cap_b": 7.0
-  },
-  {
-   "sym": "CTRI",
-   "name": "Centuri Holdings, Inc.",
-   "chg": 7.26,
-   "cap_b": 2.3
-  },
-  {
-   "sym": "FRVO",
-   "name": "Fervo Energy Company",
-   "chg": 6.79,
-   "cap_b": 3.8
-  },
-  {
-   "sym": "DDOG",
-   "name": "Datadog, Inc.",
-   "chg": 6.44,
-   "cap_b": 63.5
-  },
-  {
-   "sym": "PCG",
-   "name": "Pacific Gas & Electric Co.",
-   "chg": 6.18,
-   "cap_b": 31.8
-  },
-  {
-   "sym": "TARS",
-   "name": "Tarsus Pharmaceuticals, Inc.",
-   "chg": 6.1,
-   "cap_b": 3.9
-  },
-  {
-   "sym": "KRSA",
-   "name": "Korsana Biosciences, Inc.",
-   "chg": 6.07,
-   "cap_b": 2.0
-  },
-  {
-   "sym": "LYCA",
-   "name": "Lycia Therapeutics, Inc.",
-   "chg": 6.04,
-   "cap_b": 2.6
-  },
-  {
-   "sym": "ACAD",
-   "name": "ACADIA Pharmaceuticals Inc.",
-   "chg": 6.03,
-   "cap_b": 3.3
-  },
-  {
-   "sym": "KEP",
-   "name": "Korea Electric Power Corporatio",
-   "chg": 5.91,
-   "cap_b": 13.6
-  },
-  {
-   "sym": "INCY",
-   "name": "Incyte Corporation",
-   "chg": 5.9,
-   "cap_b": 25.2
-  },
-  {
-   "sym": "VCYT",
-   "name": "Veracyte, Inc.",
-   "chg": 5.87,
-   "cap_b": 2.5
-  },
-  {
-   "sym": "PURR",
-   "name": "Hyperliquid Strategies Inc",
-   "chg": 5.86,
-   "cap_b": 2.1
-  },
-  {
-   "sym": "UTHR",
-   "name": "United Therapeutics Corporation",
-   "chg": 5.55,
-   "cap_b": 24.3
-  },
-  {
-   "sym": "TMDX",
-   "name": "TransMedics Group, Inc.",
-   "chg": 5.4,
-   "cap_b": 3.3
-  },
-  {
-   "sym": "XERS",
-   "name": "Xeris Biopharma Holdings, Inc.",
-   "chg": 5.38,
-   "cap_b": 3.5
-  },
-  {
-   "sym": "PPC",
-   "name": "Pilgrim's Pride Corporation",
-   "chg": 5.27,
-   "cap_b": 6.9
-  },
-  {
-   "sym": "CHA",
-   "name": "Chagee Holdings Limited",
-   "chg": 5.16,
-   "cap_b": 2.6
-  },
-  {
-   "sym": "TIGO",
-   "name": "Millicom International Cellular",
-   "chg": 5.15,
-   "cap_b": 14.4
-  },
-  {
-   "sym": "EFXT",
-   "name": "Enerflex Ltd",
-   "chg": 5.13,
-   "cap_b": 2.5
-  },
-  {
-   "sym": "PFG",
-   "name": "Principal Financial Group Inc",
-   "chg": 5.0,
-   "cap_b": 20.0
-  },
-  {
-   "sym": "SNOW",
-   "name": "Snowflake Inc.",
-   "chg": 4.94,
-   "cap_b": 99.1
-  },
-  {
-   "sym": "VRDN",
-   "name": "Viridian Therapeutics, Inc.",
-   "chg": 4.8,
-   "cap_b": 4.5
-  },
-  {
-   "sym": "FIGR",
-   "name": "Figure Technology Solutions, In",
-   "chg": 4.78,
-   "cap_b": 6.0
-  },
-  {
-   "sym": "TAC",
-   "name": "TransAlta Corporation",
-   "chg": 4.6,
-   "cap_b": 4.7
-  },
-  {
-   "sym": "TRLN",
-   "name": "Treeline Biosciences, Inc.",
-   "chg": 4.58,
-   "cap_b": 2.1
-  },
-  {
-   "sym": "CVSA",
-   "name": "Covista Inc.",
-   "chg": 4.54,
-   "cap_b": 3.9
-  },
-  {
-   "sym": "GWRE",
-   "name": "Guidewire Software, Inc.",
-   "chg": 4.46,
-   "cap_b": 11.2
-  },
-  {
-   "sym": "ORA",
-   "name": "Ormat Technologies, Inc.",
-   "chg": 4.41,
-   "cap_b": 5.9
-  },
-  {
-   "sym": "TVTX",
-   "name": "Travere Therapeutics, Inc.",
-   "chg": 4.4,
-   "cap_b": 5.6
-  },
-  {
-   "sym": "BEP",
-   "name": "Brookfield Renewable Partners L",
-   "chg": 4.38,
-   "cap_b": 23.9
-  }
- ],
- "losers": [
-  {
-   "sym": "USAR",
-   "name": "USA Rare Earth, Inc.",
-   "chg": -15.2,
-   "cap_b": 2.0
-  },
-  {
-   "sym": "SLS",
-   "name": "SELLAS Life Sciences Group, Inc",
-   "chg": -14.52,
-   "cap_b": 3.1
-  },
-  {
-   "sym": "TTWO",
-   "name": "Take-Two Interactive Software, ",
-   "chg": -9.4,
-   "cap_b": 39.3
-  },
-  {
-   "sym": "LKFT",
-   "name": "Lakefront Biotherapeutics",
-   "chg": -9.3,
-   "cap_b": 2.0
-  },
-  {
-   "sym": "BMY",
-   "name": "Bristol-Myers Squibb Company",
-   "chg": -8.4,
-   "cap_b": 112.2
-  },
-  {
-   "sym": "CRSP",
-   "name": "CRISPR Therapeutics AG",
-   "chg": -8.26,
-   "cap_b": 3.8
-  },
-  {
-   "sym": "USLM",
-   "name": "United States Lime & Minerals, ",
-   "chg": -7.82,
-   "cap_b": 3.0
-  },
-  {
-   "sym": "NWL",
-   "name": "Newell Brands Inc.",
-   "chg": -7.6,
-   "cap_b": 2.2
-  },
-  {
-   "sym": "ECO",
-   "name": "Okeanis Eco Tankers Corp.",
-   "chg": -7.58,
-   "cap_b": 2.9
-  },
-  {
-   "sym": "FRO",
-   "name": "Frontline Plc",
-   "chg": -7.11,
+   "sym": "VSAT",
+   "name": "ViaSat, Inc.",
+   "chg": 7.01,
    "cap_b": 9.3
   },
   {
-   "sym": "DHT",
-   "name": "DHT Holdings, Inc.",
-   "chg": -7.1,
-   "cap_b": 3.6
+   "sym": "RBRK",
+   "name": "Rubrik, Inc.",
+   "chg": 6.05,
+   "cap_b": 22.1
   },
   {
-   "sym": "HAFN",
-   "name": "Hafnia Limited",
-   "chg": -7.03,
-   "cap_b": 4.5
+   "sym": "QNT",
+   "name": "Quantinuum Inc.",
+   "chg": 6.18,
+   "cap_b": 14.4
   },
   {
-   "sym": "VGNT",
-   "name": "Versigent PLC",
-   "chg": -6.71,
-   "cap_b": 3.0
+   "sym": "ANT",
+   "name": "Anthropic, PBC",
+   "chg": 5.36,
+   "cap_b": 1735.2
   },
   {
-   "sym": "MSGR",
-   "name": "MSG Rangers Corp.",
-   "chg": -6.7,
-   "cap_b": 2.7
+   "sym": "ARM",
+   "name": "Arm Holdings plc",
+   "chg": 5.21,
+   "cap_b": 171.0
   },
   {
-   "sym": "HIMS",
-   "name": "Hims & Hers Health, Inc.",
-   "chg": -6.66,
-   "cap_b": 2.8
+   "sym": "FSLY",
+   "name": "Fastly, Inc.",
+   "chg": 4.77,
+   "cap_b": 2.9
   },
   {
-   "sym": "LEA",
-   "name": "Lear Corporation",
-   "chg": -6.62,
-   "cap_b": 4.6
+   "sym": "CBRS",
+   "name": "Cerebras Systems Inc.",
+   "chg": 5.16,
+   "cap_b": 26.1
   },
   {
-   "sym": "TRN",
-   "name": "Trinity Industries, Inc.",
-   "chg": -6.52,
+   "sym": "DMRA",
+   "name": "Damora Therapeutics, Inc.",
+   "chg": 4.6,
    "cap_b": 2.1
+  },
+  {
+   "sym": "SYM",
+   "name": "Symbotic Inc.",
+   "chg": 4.8,
+   "cap_b": 19.5
+  },
+  {
+   "sym": "ILMN",
+   "name": "Illumina, Inc.",
+   "chg": 4.45,
+   "cap_b": 31.7
+  },
+  {
+   "sym": "CELC",
+   "name": "Celcuity Inc.",
+   "chg": 4.67,
+   "cap_b": 3.1
+  },
+  {
+   "sym": "DT",
+   "name": "Dynatrace, Inc.",
+   "chg": 4.22,
+   "cap_b": 13.9
   },
   {
    "sym": "TDW",
    "name": "Tidewater Inc.",
-   "chg": -6.35,
-   "cap_b": 3.3
+   "chg": 4.69,
+   "cap_b": 3.4
   },
   {
-   "sym": "BLDR",
-   "name": "Builders FirstSource, Inc.",
-   "chg": -6.32,
-   "cap_b": 5.5
+   "sym": "FLEX",
+   "name": "Flex Ltd.",
+   "chg": 4.08,
+   "cap_b": 27.5
   },
   {
-   "sym": "VCTR",
-   "name": "Victory Capital Holdings, Inc. ",
-   "chg": -6.23,
-   "cap_b": 7.2
+   "sym": "SMTC",
+   "name": "Semtech Corporation",
+   "chg": 4.38,
+   "cap_b": 10.5
+  },
+  {
+   "sym": "SANM",
+   "name": "Sanmina Corporation",
+   "chg": 4.13,
+   "cap_b": 8.5
+  },
+  {
+   "sym": "TXG",
+   "name": "10x Genomics, Inc.",
+   "chg": 3.94,
+   "cap_b": 8.3
+  },
+  {
+   "sym": "TWST",
+   "name": "Twist Bioscience Corporation",
+   "chg": 3.99,
+   "cap_b": 7.0
+  },
+  {
+   "sym": "WDC",
+   "name": "Western Digital Corporation",
+   "chg": 3.44,
+   "cap_b": 122.1
+  },
+  {
+   "sym": "GME",
+   "name": "GameStop Corporation",
+   "chg": 4.21,
+   "cap_b": 10.6
+  },
+  {
+   "sym": "SHOP",
+   "name": "Shopify Inc.",
+   "chg": 3.96,
+   "cap_b": 219.7
+  },
+  {
+   "sym": "GGAL",
+   "name": "Grupo Financiero Galicia S.A.",
+   "chg": 3.68,
+   "cap_b": 4.9
+  },
+  {
+   "sym": "PRIM",
+   "name": "Primoris Services Corporation",
+   "chg": 3.6,
+   "cap_b": 3.5
+  },
+  {
+   "sym": "AMLX",
+   "name": "Amylyx Pharmaceuticals, Inc.",
+   "chg": 3.81,
+   "cap_b": 4.2
+  },
+  {
+   "sym": "WULF",
+   "name": "TeraWulf Inc.",
+   "chg": 3.73,
+   "cap_b": 4.5
+  },
+  {
+   "sym": "MTSI",
+   "name": "MACOM Technology Solutions Hold",
+   "chg": 3.62,
+   "cap_b": 18.4
+  },
+  {
+   "sym": "DFTX",
+   "name": "Definium Therapeutics, Inc.",
+   "chg": 3.52,
+   "cap_b": 4.5
+  },
+  {
+   "sym": "BB",
+   "name": "BlackBerry Limited",
+   "chg": 3.63,
+   "cap_b": 6.5
+  },
+  {
+   "sym": "VCYT",
+   "name": "Veracyte, Inc.",
+   "chg": 3.2,
+   "cap_b": 2.6
+  },
+  {
+   "sym": "FN",
+   "name": "Fabrinet",
+   "chg": 3.84,
+   "cap_b": 11.7
+  },
+  {
+   "sym": "NRG",
+   "name": "NRG Energy, Inc.",
+   "chg": 3.68,
+   "cap_b": 21.7
+  },
+  {
+   "sym": "PVLA",
+   "name": "Palvella Therapeutics, Inc.",
+   "chg": 2.63,
+   "cap_b": 2.5
+  }
+ ],
+ "losers": [
+  {
+   "sym": "SLS",
+   "name": "SELLAS Life Sciences Group, Inc",
+   "chg": -15.19,
+   "cap_b": 2.6
+  },
+  {
+   "sym": "SHG",
+   "name": "Shinhan Financial Group Co Ltd",
+   "chg": -7.08,
+   "cap_b": 27.6
+  },
+  {
+   "sym": "AAOI",
+   "name": "Applied Optoelectronics, Inc.",
+   "chg": -6.73,
+   "cap_b": 2.8
+  },
+  {
+   "sym": "WF",
+   "name": "Woori Financial Group Inc.",
+   "chg": -6.89,
+   "cap_b": 15.5
+  },
+  {
+   "sym": "ACI",
+   "name": "Albertsons Companies, Inc.",
+   "chg": -6.96,
+   "cap_b": 5.2
+  },
+  {
+   "sym": "KB",
+   "name": "KB Financial Group Inc",
+   "chg": -6.38,
+   "cap_b": 35.0
+  },
+  {
+   "sym": "VIRT",
+   "name": "Virtu Financial, Inc.",
+   "chg": -5.28,
+   "cap_b": 11.4
+  },
+  {
+   "sym": "CRCL",
+   "name": "Circle Internet Group, Inc.",
+   "chg": -5.23,
+   "cap_b": 10.5
+  },
+  {
+   "sym": "CVI",
+   "name": "CVR Energy Inc.",
+   "chg": -4.73,
+   "cap_b": 2.8
+  },
+  {
+   "sym": "WRBY",
+   "name": "Warby Parker Inc.",
+   "chg": -4.66,
+   "cap_b": 2.6
+  },
+  {
+   "sym": "PFE",
+   "name": "Pfizer, Inc.",
+   "chg": -4.18,
+   "cap_b": 152.7
+  },
+  {
+   "sym": "LYFT",
+   "name": "Lyft, Inc.",
+   "chg": -4.14,
+   "cap_b": 5.4
+  },
+  {
+   "sym": "TTAN",
+   "name": "ServiceTitan, Inc.",
+   "chg": -3.66,
+   "cap_b": 6.8
+  },
+  {
+   "sym": "HUBS",
+   "name": "HubSpot, Inc.",
+   "chg": -4.19,
+   "cap_b": 8.0
+  },
+  {
+   "sym": "EEFT",
+   "name": "Euronet Worldwide, Inc.",
+   "chg": -4.15,
+   "cap_b": 2.4
+  },
+  {
+   "sym": "COIN",
+   "name": "Coinbase Global, Inc.",
+   "chg": -4.17,
+   "cap_b": 24.0
+  },
+  {
+   "sym": "LOGI",
+   "name": "Logitech International S.A. - R",
+   "chg": -3.73,
+   "cap_b": 12.6
+  },
+  {
+   "sym": "AAP",
+   "name": "Advance Auto Parts Inc.",
+   "chg": -3.79,
+   "cap_b": 2.2
+  },
+  {
+   "sym": "CRK",
+   "name": "Comstock Resources, Inc.",
+   "chg": -3.84,
+   "cap_b": 2.9
+  },
+  {
+   "sym": "PINS",
+   "name": "Pinterest, Inc.",
+   "chg": -3.88,
+   "cap_b": 10.8
   }
  ],
  "watch": [
   {
-   "sym": "KLAC",
-   "name": "KLA",
-   "group": "반도체 소부장",
-   "date": "2026-12-14",
-   "chg": -4.79
+   "sym": "SMR",
+   "name": "뉴스케일",
+   "group": "원전·에너지",
+   "date": "2026-12-15",
+   "chg": -5.04
+  },
+  {
+   "sym": "COIN",
+   "name": "코인베이스",
+   "group": "디지털자산",
+   "date": "2026-12-15",
+   "chg": -4.22
+  },
+  {
+   "sym": "OKLO",
+   "name": "오클로",
+   "group": "원전·에너지",
+   "date": "2026-12-15",
+   "chg": -3.5
+  },
+  {
+   "sym": "RKLB",
+   "name": "로켓랩",
+   "group": "우주항공",
+   "date": "2026-12-15",
+   "chg": 3.39
+  },
+  {
+   "sym": "LITE",
+   "name": "루멘텀",
+   "group": "광통신",
+   "date": "2026-12-15",
+   "chg": 3.22
   },
   {
    "sym": "CEG",
    "name": "콘스텔레이션",
    "group": "원전·에너지",
-   "date": "2026-12-14",
-   "chg": 4.32
-  },
-  {
-   "sym": "SNPS",
-   "name": "시놉시스",
-   "group": "반도체",
-   "date": "2026-12-14",
-   "chg": 4.26
-  },
-  {
-   "sym": "LRCX",
-   "name": "램리서치",
-   "group": "반도체 소부장",
-   "date": "2026-12-14",
-   "chg": -4.21
-  },
-  {
-   "sym": "AMAT",
-   "name": "어플라이드머티리얼즈",
-   "group": "반도체 소부장",
-   "date": "2026-12-14",
-   "chg": -4.07
-  },
-  {
-   "sym": "TSLA",
-   "name": "테슬라",
-   "group": "2차전지",
-   "date": "2026-12-14",
-   "chg": 3.84
-  },
-  {
-   "sym": "^N225",
-   "name": "닛케이225",
-   "group": "아시아",
-   "date": "2026-12-11",
-   "chg": -3.76
-  },
-  {
-   "sym": "^SOX",
-   "name": "필라델피아 반도체",
-   "group": "반도체",
-   "date": "2026-12-14",
-   "chg": -3.07
-  },
-  {
-   "sym": "NVDA",
-   "name": "엔비디아",
-   "group": "반도체",
-   "date": "2026-12-14",
-   "chg": -3.07
+   "date": "2026-12-15",
+   "chg": 3.06
   }
  ]
 }
