@@ -1274,6 +1274,18 @@
    "weight": 0.3,
    "src": "https://www.blockmedia.co.kr/archives/1180217",
    "catalyst": "apple_micron"
+  },
+  {
+   "date": "2026-12-18",
+   "themes": [
+    "반도체",
+    "반도체 소부장"
+   ],
+   "kind": "해외 실적 서프라이즈",
+   "what": "마이크론 매출 4.7배·사상 최대·가이던스 상회 — 다만 시간외 -4~5%(셀온)",
+   "weight": 0.3,
+   "src": "https://www.fnnews.com/news/202612180624470818",
+   "catalyst": "mu_q1"
   }
  ]
 }
