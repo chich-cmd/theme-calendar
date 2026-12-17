@@ -1,0 +1,225 @@
+{
+ "date": "2026-12-18",
+ "status": "open",
+ "source": "naver-finance",
+ "time": "08:31",
+ "base_day": "2026-12-17",
+ "rule": "NXT 프리마켓 가격이 전 거래일 KRX 종가 대비 3.0% 이상",
+ "sessions": {
+  "PRE_MARKET": 598
+ },
+ "traded": 598,
+ "stocks": [
+  {
+   "code": "032190",
+   "name": "다우데이타",
+   "market": "KOSDAQ",
+   "base": 19270.0,
+   "price": 22100.0,
+   "chg": 14.69,
+   "eok": 165.7,
+   "vol": 757487.0
+  },
+  {
+   "code": "424870",
+   "name": "이뮨온시아",
+   "market": "KOSDAQ",
+   "base": 2580.0,
+   "price": 2910.0,
+   "chg": 12.79,
+   "eok": 91.2,
+   "vol": 3079499.0
+  },
+  {
+   "code": "469610",
+   "name": "이노테크",
+   "market": "KOSDAQ",
+   "base": 11920.0,
+   "price": 13290.0,
+   "chg": 11.49,
+   "eok": 60.6,
+   "vol": 455671.0
+  },
+  {
+   "code": "033240",
+   "name": "자화전자",
+   "market": "KOSPI",
+   "base": 21500.0,
+   "price": 23900.0,
+   "chg": 11.16,
+   "eok": 650.7,
+   "vol": 2718331.0
+  },
+  {
+   "code": "190510",
+   "name": "나무가",
+   "market": "KOSDAQ",
+   "base": 19480.0,
+   "price": 20950.0,
+   "chg": 7.55,
+   "eok": 166.4,
+   "vol": 809881.0
+  },
+  {
+   "code": "0120G0",
+   "name": "삼양바이오팜",
+   "market": "KOSPI",
+   "base": 50500.0,
+   "price": 53600.0,
+   "chg": 6.14,
+   "eok": 34.3,
+   "vol": 62336.0
+  },
+  {
+   "code": "476830",
+   "name": "알지노믹스",
+   "market": "KOSDAQ",
+   "base": 33200.0,
+   "price": 35200.0,
+   "chg": 6.02,
+   "eok": 100.2,
+   "vol": 286978.0
+  },
+  {
+   "code": "138610",
+   "name": "나이벡",
+   "market": "KOSDAQ",
+   "base": 14770.0,
+   "price": 15510.0,
+   "chg": 5.01,
+   "eok": 17.8,
+   "vol": 111201.0
+  },
+  {
+   "code": "016800",
+   "name": "퍼시스",
+   "market": "KOSPI",
+   "base": 25200.0,
+   "price": 26400.0,
+   "chg": 4.76,
+   "eok": 0.5,
+   "vol": 1905.0
+  },
+  {
+   "code": "287840",
+   "name": "인투셀",
+   "market": "KOSDAQ",
+   "base": 14520.0,
+   "price": 15170.0,
+   "chg": 4.48,
+   "eok": 3.1,
+   "vol": 19729.0
+  },
+  {
+   "code": "009240",
+   "name": "한샘",
+   "market": "KOSPI",
+   "base": 31550.0,
+   "price": 32850.0,
+   "chg": 4.12,
+   "eok": 33.9,
+   "vol": 102851.0
+  },
+  {
+   "code": "023590",
+   "name": "다우기술",
+   "market": "KOSPI",
+   "base": 37050.0,
+   "price": 38350.0,
+   "chg": 3.51,
+   "eok": 28.3,
+   "vol": 72639.0
+  },
+  {
+   "code": "237690",
+   "name": "에스티팜",
+   "market": "KOSDAQ",
+   "base": 82700.0,
+   "price": 85600.0,
+   "chg": 3.51,
+   "eok": 28.9,
+   "vol": 33504.0
+  },
+  {
+   "code": "437730",
+   "name": "삼현",
+   "market": "KOSDAQ",
+   "base": 82300.0,
+   "price": 85100.0,
+   "chg": 3.4,
+   "eok": 452.8,
+   "vol": 532035.0
+  },
+  {
+   "code": "001460",
+   "name": "BYC",
+   "market": "KOSPI",
+   "base": 36800.0,
+   "price": 37950.0,
+   "chg": 3.12,
+   "eok": 0.0,
+   "vol": null
+  }
+ ],
+ "down": [
+  {
+   "code": "402030",
+   "name": "코난테크놀로지",
+   "market": "KOSDAQ",
+   "base": 17520.0,
+   "price": 16670.0,
+   "chg": -4.85,
+   "eok": 13.3,
+   "vol": 79086.0
+  },
+  {
+   "code": "294570",
+   "name": "쿠콘",
+   "market": "KOSDAQ",
+   "base": 36900.0,
+   "price": 35500.0,
+   "chg": -3.79,
+   "eok": 34.2,
+   "vol": 94914.0
+  },
+  {
+   "code": "220100",
+   "name": "퓨쳐켐",
+   "market": "KOSDAQ",
+   "base": 6210.0,
+   "price": 6000.0,
+   "chg": -3.38,
+   "eok": 2.7,
+   "vol": 43762.0
+  }
+ ],
+ "sample": {
+  "tradingSessionType": "PRE_MARKET",
+  "overMarketStatus": "OPEN",
+  "overPrice": "23,900",
+  "openPrice": "22,900",
+  "highPrice": "24,950",
+  "lowPrice": "22,500",
+  "compareToPreviousPrice": {
+   "code": "2",
+   "text": "상승",
+   "name": "RISING"
+  },
+  "compareToPreviousClosePrice": "2,400",
+  "fluctuationsRatio": "11.16",
+  "localTradedAt": "2026-12-18T08:30:38.697038+09:00",
+  "tradeStopType": {
+   "code": "1",
+   "text": "운영.Trading",
+   "name": "TRADING"
+  },
+  "tradableStatus": "tradable",
+  "tradableStatusCode": "ok",
+  "tradableStatusUpdatedAt": "2026-12-18T07:10:15.346+09:00",
+  "accumulatedTradingVolume": "2,718,331",
+  "accumulatedTradingValue": "651억",
+  "accumulatedTradingVolumeRaw": "2718331",
+  "accumulatedTradingValueRaw": "65072000000"
+ },
+ "generatedAt": "2026-12-18T08:31:31+09:00"
+}
