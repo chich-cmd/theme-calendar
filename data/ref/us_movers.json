@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:01:14+09:00",
+ "updated": "2026-12-17T10:51:56+09:00",
  "gainers": [
   {
    "sym": "ALKS",
@@ -64,7 +64,7 @@
   {
    "sym": "CRWV",
    "name": "CoreWeave, Inc.",
-   "chg": 14.35,
+   "chg": 14.36,
    "cap_b": 26.6
   },
   {
@@ -95,7 +95,7 @@
    "sym": "ENTG",
    "name": "Entegris, Inc.",
    "chg": 12.2,
-   "cap_b": 23.1
+   "cap_b": 23.0
   },
   {
    "sym": "MXL",
@@ -128,16 +128,16 @@
    "cap_b": 14.1
   },
   {
-   "sym": "TSEM",
-   "name": "Tower Semiconductor Ltd.",
-   "chg": 11.3,
-   "cap_b": 15.6
-  },
-  {
    "sym": "AXTI",
    "name": "AXT Inc",
    "chg": 11.3,
    "cap_b": 2.3
+  },
+  {
+   "sym": "TSEM",
+   "name": "Tower Semiconductor Ltd.",
+   "chg": 11.3,
+   "cap_b": 15.6
   },
   {
    "sym": "STX",
@@ -457,6 +457,13 @@
    "chg": -4.13
   },
   {
+   "sym": "CL=F",
+   "name": "WTI",
+   "group": "정유·화학",
+   "date": "2026-12-16",
+   "chg": 4.01
+  },
+  {
    "sym": "CEG",
    "name": "콘스텔레이션",
    "group": "원전·에너지",
@@ -471,13 +478,6 @@
    "chg": 3.56
   },
   {
-   "sym": "CL=F",
-   "name": "WTI",
-   "group": "정유·화학",
-   "date": "2026-12-16",
-   "chg": 3.52
-  },
-  {
    "sym": "NVDA",
    "name": "엔비디아",
    "group": "반도체",
@@ -489,7 +489,7 @@
    "name": "나스닥 선물",
    "group": "아시아",
    "date": "2026-12-16",
-   "chg": 3.16
+   "chg": 3.4
   },
   {
    "sym": "COHR",
