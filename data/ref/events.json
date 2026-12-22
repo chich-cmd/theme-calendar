@@ -1331,6 +1331,17 @@
    "weight": 0.5,
    "src": "https://www.g-enews.com/article/Economy/2026/12/20261221094850913544093b5d4e_1",
    "catalyst": "telemed"
+  },
+  {
+   "date": "2026-12-23",
+   "themes": [
+    "의료AI·의료기기"
+   ],
+   "kind": "정책",
+   "what": "비대면 진료 24일 정식 시행(시행일 도래 정책, 전날과 같은 재료)",
+   "weight": 0.5,
+   "src": "https://www.g-enews.com/article/Economy/2026/12/20261221094850913544093b5d4e_1",
+   "catalyst": "telemed"
   }
  ]
 }
