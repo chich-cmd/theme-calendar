@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-23",
+ "status": "open",
+ "source": "naver-finance",
+ "time": "08:31",
+ "base_day": "2026-12-22",
+ "rule": "NXT 프리마켓 가격이 전 거래일 KRX 종가 대비 3.0% 이상",
+ "sessions": {
+  "PRE_MARKET": 597
+ },
+ "traded": 597,
+ "stocks": [
+  {
+   "code": "229640",
+   "name": "LS에코에너지",
+   "market": "KOSPI",
+   "base": 39350.0,
+   "price": 49500.0,
+   "chg": 25.79,
+   "eok": 632.2,
+   "vol": 1336374.0
+  },
+  {
+   "code": "114190",
+   "name": "강원에너지",
+   "market": "KOSDAQ",
+   "base": 7020.0,
+   "price": 8180.0,
+   "chg": 16.52,
+   "eok": 234.2,
+   "vol": 2911692.0
+  },
+  {
+   "code": "127120",
+   "name": "제이에스링크",
+   "market": "KOSDAQ",
+   "base": 22700.0,
+   "price": 25800.0,
+   "chg": 13.66,
+   "eok": 164.6,
+   "vol": 641368.0
+  },
+  {
+   "code": "009520",
+   "name": "포스코엠텍",
+   "market": "KOSDAQ",
+   "base": 11550.0,
+   "price": 12710.0,
+   "chg": 10.04,
+   "eok": 181.6,
+   "vol": 1414389.0
+  },
+  {
+   "code": "095500",
+   "name": "미래나노텍",
+   "market": "KOSDAQ",
+   "base": 5400.0,
+   "price": 5930.0,
+   "chg": 9.81,
+   "eok": 59.9,
+   "vol": 1006349.0
+  },
+  {
+   "code": "378340",
+   "name": "필에너지",
+   "market": "KOSDAQ",
+   "base": 9810.0,
+   "price": 10630.0,
+   "chg": 8.36,
+   "eok": 23.7,
+   "vol": 217147.0
+  },
+  {
+   "code": "060370",
+   "name": "LS마린솔루션",
+   "market": "KOSDAQ",
+   "base": 23100.0,
+   "price": 24750.0,
+   "chg": 7.14,
+   "eok": 55.9,
+   "vol": 223569.0
+  },
+  {
+   "code": "010130",
+   "name": "고려아연",
+   "market": "KOSPI",
+   "base": 985000.0,
+   "price": 1051000.0,
+   "chg": 6.7,
+   "eok": 93.2,
+   "vol": 9064.0
+  },
+  {
+   "code": "008490",
+   "name": "서흥",
+   "market": "KOSPI",
+   "base": 15990.0,
+   "price": 16900.0,
+   "chg": 5.69,
+   "eok": 0.9,
+   "vol": 5772.0
+  },
+  {
+   "code": "101730",
+   "name": "위메이드맥스",
+   "market": "KOSDAQ",
+   "base": 4835.0,
+   "price": 5080.0,
+   "chg": 5.07,
+   "eok": 99.2,
+   "vol": 1923151.0
+  },
+  {
+   "code": "195870",
+   "name": "해성디에스",
+   "market": "KOSPI",
+   "base": 46650.0,
+   "price": 48900.0,
+   "chg": 4.82,
+   "eok": 13.6,
+   "vol": 28077.0
+  },
+  {
+   "code": "006260",
+   "name": "LS",
+   "market": "KOSPI",
+   "base": 220500.0,
+   "price": 231000.0,
+   "chg": 4.76,
+   "eok": 53.9,
+   "vol": 23659.0
+  },
+  {
+   "code": "033640",
+   "name": "네패스",
+   "market": "KOSDAQ",
+   "base": 17700.0,
+   "price": 18540.0,
+   "chg": 4.75,
+   "eok": 13.9,
+   "vol": 73521.0
+  },
+  {
+   "code": "0126Z0",
+   "name": "삼성에피스홀딩스",
+   "market": "KOSPI",
+   "base": 405500.0,
+   "price": 423500.0,
+   "chg": 4.44,
+   "eok": 285.0,
+   "vol": 68344.0
+  },
+  {
+   "code": "000500",
+   "name": "가온전선",
+   "market": "KOSPI",
+   "base": 225000.0,
+   "price": 233500.0,
+   "chg": 3.78,
+   "eok": 55.7,
+   "vol": 23986.0
+  },
+  {
+   "code": "047050",
+   "name": "포스코인터내셔널",
+   "market": "KOSPI",
+   "base": 49250.0,
+   "price": 50900.0,
+   "chg": 3.35,
+   "eok": 108.2,
+   "vol": 213586.0
+  },
+  {
+   "code": "000670",
+   "name": "영풍",
+   "market": "KOSPI",
+   "base": 29950.0,
+   "price": 30900.0,
+   "chg": 3.17,
+   "eok": 0.7,
+   "vol": 2320.0
+  },
+  {
+   "code": "281820",
+   "name": "케이씨텍",
+   "market": "KOSPI",
+   "base": 109500.0,
+   "price": 112900.0,
+   "chg": 3.11,
+   "eok": 16.3,
+   "vol": 14454.0
+  }
+ ],
+ "down": [
+  {
+   "code": "033240",
+   "name": "자화전자",
+   "market": "KOSPI",
+   "base": 24800.0,
+   "price": 23650.0,
+   "chg": -4.64,
+   "eok": 46.6,
+   "vol": 194061.0
+  },
+  {
+   "code": "494120",
+   "name": "큐리오시스",
+   "market": "KOSDAQ",
+   "base": 26500.0,
+   "price": 25500.0,
+   "chg": -3.77,
+   "eok": 15.4,
+   "vol": 60858.0
+  },
+  {
+   "code": "064550",
+   "name": "바이오니아",
+   "market": "KOSDAQ",
+   "base": 7920.0,
+   "price": 7640.0,
+   "chg": -3.54,
+   "eok": 6.8,
+   "vol": 88086.0
+  },
+  {
+   "code": "456160",
+   "name": "지투지바이오",
+   "market": "KOSDAQ",
+   "base": 58000.0,
+   "price": 56000.0,
+   "chg": -3.45,
+   "eok": 19.7,
+   "vol": 34498.0
+  },
+  {
+   "code": "052400",
+   "name": "코나아이",
+   "market": "KOSDAQ",
+   "base": 34300.0,
+   "price": 33200.0,
+   "chg": -3.21,
+   "eok": 80.7,
+   "vol": 237554.0
+  },
+  {
+   "code": "098070",
+   "name": "한텍",
+   "market": "KOSDAQ",
+   "base": 17090.0,
+   "price": 16560.0,
+   "chg": -3.1,
+   "eok": 9.8,
+   "vol": 58579.0
+  }
+ ],
+ "sample": {
+  "tradingSessionType": "PRE_MARKET",
+  "overMarketStatus": "OPEN",
+  "overPrice": "423,500",
+  "openPrice": "407,000",
+  "highPrice": "425,000",
+  "lowPrice": "404,500",
+  "compareToPreviousPrice": {
+   "code": "2",
+   "text": "상승",
+   "name": "RISING"
+  },
+  "compareToPreviousClosePrice": "20,500",
+  "fluctuationsRatio": "5.09",
+  "localTradedAt": "2026-12-23T08:30:52.772635+09:00",
+  "tradeStopType": {
+   "code": "1",
+   "text": "운영.Trading",
+   "name": "TRADING"
+  },
+  "tradableStatus": "tradable",
+  "tradableStatusCode": "ok",
+  "tradableStatusUpdatedAt": "2026-12-23T07:10:13.908+09:00",
+  "accumulatedTradingVolume": "68,344",
+  "accumulatedTradingValue": "285억",
+  "accumulatedTradingVolumeRaw": "68344",
+  "accumulatedTradingValueRaw": "28496000000"
+ },
+ "generatedAt": "2026-12-23T08:31:42+09:00"
+}
