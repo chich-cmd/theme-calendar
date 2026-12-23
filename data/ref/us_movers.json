@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:01:16+09:00",
+ "updated": "2026-12-23T10:32:49+09:00",
  "gainers": [
   {
    "sym": "MP",
@@ -116,16 +116,16 @@
    "cap_b": 11.2
   },
   {
+   "sym": "WEGZY",
+   "name": "Weg SA",
+   "chg": 4.22,
+   "cap_b": 36.3
+  },
+  {
    "sym": "ECO",
    "name": "Okeanis Eco Tankers Corp.",
    "chg": 4.2,
    "cap_b": 3.4
-  },
-  {
-   "sym": "LKNCY",
-   "name": "Luckin Coffee Inc.",
-   "chg": 4.02,
-   "cap_b": 10.4
   },
   {
    "sym": "YPF",
@@ -150,12 +150,6 @@
    "name": "Gilead Sciences, Inc.",
    "chg": 3.76,
    "cap_b": 200.3
-  },
-  {
-   "sym": "SCGLY",
-   "name": "Societe Generale",
-   "chg": 3.7,
-   "cap_b": 53.2
   },
   {
    "sym": "GDDY",
@@ -240,6 +234,12 @@
    "name": "Ubiquiti Inc.",
    "chg": 3.29,
    "cap_b": 50.5
+  },
+  {
+   "sym": "VIST",
+   "name": "Vista Energy S.A.B. de C.V.",
+   "chg": 3.27,
+   "cap_b": 5.7
   }
  ],
  "losers": [
@@ -429,13 +429,6 @@
    "chg": -6.81
   },
   {
-   "sym": "BTC-USD",
-   "name": "비트코인",
-   "group": "디지털자산",
-   "date": "2026-12-22",
-   "chg": 6.6
-  },
-  {
    "sym": "KLAC",
    "name": "KLA",
    "group": "반도체 소부장",
@@ -483,13 +476,6 @@
    "group": "반도체",
    "date": "2026-12-22",
    "chg": -3.26
-  },
-  {
-   "sym": "CL=F",
-   "name": "WTI",
-   "group": "정유·화학",
-   "date": "2026-12-22",
-   "chg": 3.16
   },
   {
    "sym": "TSM",
