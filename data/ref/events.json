@@ -1342,6 +1342,28 @@
    "weight": 0.5,
    "src": "https://www.g-enews.com/article/Economy/2026/12/20261221094850913544093b5d4e_1",
    "catalyst": "telemed"
+  },
+  {
+   "date": "2026-12-24",
+   "themes": [
+    "의료AI·의료기기"
+   ],
+   "kind": "정책",
+   "what": "비대면 진료 오늘 정식 시행(시행일 도래, 전날과 같은 재료) — 단 루닛 경영진 312억 매도 예고로 장후 -11%",
+   "weight": 0.5,
+   "src": "https://www.g-enews.com/article/Economy/2026/12/20261221094850913544093b5d4e_1",
+   "catalyst": "telemed"
+  },
+  {
+   "date": "2026-12-24",
+   "themes": [
+    "반도체"
+   ],
+   "kind": "정책",
+   "what": "美, 미중 무역 휴전 6개월 연장 발표 · 트럼프 대중 칩 수출제한 법안에 우려 표명 → 엔비디아 +4.4% 반등",
+   "weight": 0.5,
+   "src": "https://www.g-enews.com/article/World/2026/12/202612240636349325e250e8e188_1",
+   "catalyst": "uscn_truce"
   }
  ]
 }

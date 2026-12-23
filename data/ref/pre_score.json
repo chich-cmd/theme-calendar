@@ -1,48 +1,49 @@
 {
- "day": "2026-12-23",
- "us_date": "2026-12-22",
+ "day": "2026-12-24",
+ "us_date": "2026-12-23",
  "us_signal": {
-  "반도체": -5.78,
-  "정유·화학": 2.08,
-  "반도체 소부장": -5.75,
-  "광통신": -7.87,
-  "2차전지": -0.83,
-  "원전·에너지": -2.81,
-  "전력기기·전선": -3.97,
-  "우주항공": -4.22,
-  "방산": 0.73,
-  "제약·바이오": -0.55,
-  "로봇": -0.98,
-  "디지털자산": 3.43,
-  "스마트폰 부품": -0.14,
-  "보안": -0.48
+  "반도체": 1.45,
+  "정유·화학": -0.97,
+  "반도체 소부장": 0.99,
+  "광통신": 2.47,
+  "2차전지": 0.28,
+  "원전·에너지": 1.52,
+  "비철금속": 7.93,
+  "전력기기·전선": 2.27,
+  "우주항공": 0.31,
+  "방산": 0.93,
+  "제약·바이오": 0.81,
+  "로봇": 0.03,
+  "디지털자산": -0.43,
+  "스마트폰 부품": 0.26,
+  "보안": 1.24
  },
  "lead20": {
-  "보안": 11,
   "제약·바이오": 8,
+  "보안": 11,
+  "원전·에너지": 1,
   "AI 소프트웨어": 5,
   "로봇": 7,
   "자동차 부품": 3,
+  "반도체": 1,
   "디지털자산": 5,
-  "엔터·미디어": 2,
   "스마트폰 부품": 0,
   "전력기기·전선": 2,
   "우주항공": 2,
+  "엔터·미디어": 2,
+  "의료AI·의료기기": 2,
   "수소": 2,
   "양자컴퓨터": 2,
-  "의료AI·의료기기": 2,
-  "2차전지": 1,
-  "원전·에너지": 1,
-  "화장품": 1,
-  "통신장비": 1,
-  "지주사": 1,
-  "디스플레이": 1,
-  "철강·강관": 1,
-  "정유·화학": 0,
-  "방산": 0,
-  "반도체": 1,
+  "광통신": 0,
+  "비철금속": 1,
   "반도체 소부장": 1,
-  "광통신": 0
+  "2차전지": 1,
+  "디스플레이": 1,
+  "지주사": 1,
+  "철강·강관": 1,
+  "통신장비": 1,
+  "방산": 0,
+  "정유·화학": 0
  },
  "weak_us": [
   "2차전지",
@@ -50,6 +51,7 @@
   "로봇",
   "방산",
   "보안",
+  "비철금속",
   "스마트폰 부품",
   "우주항공",
   "원전·에너지",
@@ -59,119 +61,370 @@
  ],
  "events": [
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "themes": [
     "의료AI·의료기기"
    ],
    "kind": "정책",
-   "what": "비대면 진료 24일 정식 시행(시행일 도래 정책, 전날과 같은 재료)",
+   "what": "비대면 진료 오늘 정식 시행(시행일 도래, 전날과 같은 재료) — 단 루닛 경영진 312억 매도 예고로 장후 -11%",
    "weight": 0.5,
    "src": "https://www.g-enews.com/article/Economy/2026/12/20261221094850913544093b5d4e_1",
    "catalyst": "telemed"
+  },
+  {
+   "date": "2026-12-24",
+   "themes": [
+    "반도체"
+   ],
+   "kind": "정책",
+   "what": "美, 미중 무역 휴전 6개월 연장 발표 · 트럼프 대중 칩 수출제한 법안에 우려 표명 → 엔비디아 +4.4% 반등",
+   "weight": 0.5,
+   "src": "https://www.g-enews.com/article/World/2026/12/202612240636349325e250e8e188_1",
+   "catalyst": "uscn_truce"
   }
  ],
  "nxt_flow": {
-  "제약·바이오": 0.2,
-  "디지털자산": -0.48,
-  "자동차 부품": -0.67,
-  "LNG·가스": 1.12,
-  "AI 소프트웨어": -0.73,
-  "2차전지": -0.66,
-  "로봇": -0.27,
-  "조선": -0.41,
-  "반도체 소부장": -0.85,
-  "반도체": -0.75,
-  "전력기기·전선": -0.68,
-  "원전·에너지": 0.58,
-  "보안": 2.63
+  "보안": -0.13,
+  "비철금속": 0.58,
+  "제약·바이오": 1.2,
+  "원전·에너지": 1.79,
+  "2차전지": 0.85,
+  "AI 소프트웨어": 0.28,
+  "자동차 부품": -0.01,
+  "반도체": 0.28,
+  "전력기기·전선": 0.2
  },
  "regime": {
   "recent": 0.277,
   "long": 0.295
  },
  "baskets": {
-  "우주항공": [
+  "디스플레이": [
    {
-    "name": "하나에어로",
-    "ret60": 42.7,
+    "name": "예선테크",
+    "ret60": 39.6,
+    "times": 7,
+    "primary": true
+   },
+   {
+    "name": "풍원정밀",
+    "ret60": 37.0,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "비아트론",
+    "ret60": 73.8,
     "times": 5,
     "primary": true
    },
    {
-    "name": "AP위성",
-    "ret60": 49.2,
+    "name": "레이저쎌",
+    "ret60": -34.6,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "이엘피",
+    "ret60": 19.5,
+    "times": 2,
+    "primary": true
+   }
+  ],
+  "원전·에너지": [
+   {
+    "name": "오르비텍",
+    "ret60": -10.2,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "한전기술",
+    "ret60": -29.5,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "두산에너빌리티",
+    "ret60": -29.5,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "원일티엔아이",
+    "ret60": -12.9,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "강원에너지",
+    "ret60": 0.1,
+    "times": 2,
+    "primary": false
+   }
+  ],
+  "자동차 부품": [
+   {
+    "name": "네오오토",
+    "ret60": 38.4,
     "times": 6,
     "primary": true
    },
    {
-    "name": "미래에셋벤처투자",
-    "ret60": 21.8,
+    "name": "화신정공",
+    "ret60": 3.2,
+    "times": 4,
+    "primary": true
+   },
+   {
+    "name": "우신시스템",
+    "ret60": 16.5,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "오리엔트정공",
+    "ret60": -17.2,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "그리드위즈",
+    "ret60": 2.4,
+    "times": 2,
+    "primary": true
+   }
+  ],
+  "태양광": [
+   {
+    "name": "에이전트AI",
+    "ret60": -4.6,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "OCI홀딩스",
+    "ret60": -20.9,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "대명에너지",
+    "ret60": 4.2,
+    "times": 2,
+    "primary": false
+   },
+   {
+    "name": "나노신소재",
+    "ret60": 43.9,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "다스코",
+    "ret60": -10.4,
+    "times": 1,
+    "primary": false
+   }
+  ],
+  "유리기판": [
+   {
+    "name": "태성",
+    "ret60": -1.0,
+    "times": 2,
+    "primary": false
+   },
+   {
+    "name": "나인테크",
+    "ret60": -1.1,
+    "times": 2,
+    "primary": false
+   },
+   {
+    "name": "성호전자",
+    "ret60": -26.0,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "한빛레이저",
+    "ret60": -12.9,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "필옵틱스",
+    "ret60": -25.6,
+    "times": 1,
+    "primary": false
+   }
+  ],
+  "정치 테마(오세훈)": [
+   {
+    "name": "진양화학",
+    "ret60": 292.3,
     "times": 3,
     "primary": true
    },
    {
-    "name": "루미르",
-    "ret60": -6.3,
+    "name": "진양폴리",
+    "ret60": 144.2,
     "times": 3,
     "primary": true
    },
    {
-    "name": "컨텍",
-    "ret60": 27.3,
-    "times": 5,
+    "name": "진양산업",
+    "ret60": 101.9,
+    "times": 2,
     "primary": true
+   }
+  ],
+  "지주사": [
+   {
+    "name": "하림지주",
+    "ret60": 11.2,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "롯데지주",
+    "ret60": 10.8,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "HD현대",
+    "ret60": -26.7,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "GS",
+    "ret60": -33.2,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "DL",
+    "ret60": -8.7,
+    "times": 1,
+    "primary": false
+   }
+  ],
+  "게임": [
+   {
+    "name": "위메이드맥스",
+    "ret60": 9.2,
+    "times": 4,
+    "primary": true
+   },
+   {
+    "name": "썸에이지",
+    "ret60": 238.3,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "모비릭스",
+    "ret60": 50.3,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "티쓰리",
+    "ret60": 4.9,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "시프트업",
+    "ret60": -7.6,
+    "times": 1,
+    "primary": false
    }
   ],
   "풍력": [
    {
     "name": "세아제강지주",
-    "ret60": 21.6,
+    "ret60": 15.6,
     "times": 2,
     "primary": true
    },
    {
     "name": "DMS",
-    "ret60": -14.5,
+    "ret60": -15.0,
     "times": 1,
     "primary": false
    },
    {
     "name": "씨에스베어링",
-    "ret60": -10.6,
+    "ret60": -11.7,
     "times": 1,
     "primary": false
    }
   ],
-  "화장품": [
+  "자율주행": [
    {
-    "name": "아우딘퓨쳐스",
-    "ret60": -4.0,
-    "times": 5,
-    "primary": true
+    "name": "퓨런티어",
+    "ret60": -12.3,
+    "times": 1,
+    "primary": false
    },
    {
-    "name": "한국화장품제조",
-    "ret60": -17.9,
-    "times": 5,
-    "primary": true
+    "name": "인포뱅크",
+    "ret60": -26.3,
+    "times": 1,
+    "primary": false
    },
    {
-    "name": "본느",
-    "ret60": -43.4,
-    "times": 5,
-    "primary": true
+    "name": "에이테크솔루션",
+    "ret60": -9.6,
+    "times": 1,
+    "primary": false
    },
    {
-    "name": "헝셩그룹",
-    "ret60": -48.6,
-    "times": 2,
-    "primary": true
+    "name": "스마트레이더시스템",
+    "ret60": -11.4,
+    "times": 1,
+    "primary": false
    },
    {
-    "name": "아로마티카",
-    "ret60": -22.2,
-    "times": 3,
-    "primary": true
+    "name": "모트렉스",
+    "ret60": -8.7,
+    "times": 1,
+    "primary": false
+   }
+  ],
+  "정유·화학": [
+   {
+    "name": "롯데케미칼",
+    "ret60": -9.3,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "HD현대",
+    "ret60": -26.7,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "SK이노베이션",
+    "ret60": -41.0,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "S-Oil우",
+    "ret60": -30.5,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "S-Oil",
+    "ret60": -41.2,
+    "times": 1,
+    "primary": false
    }
   ],
   "초전도체": [
@@ -189,59 +442,27 @@
    },
    {
     "name": "신성델타테크",
-    "ret60": 16.4,
+    "ret60": 20.3,
     "times": 1,
     "primary": false
    },
    {
     "name": "서남",
-    "ret60": -32.6,
+    "ret60": -33.9,
     "times": 1,
     "primary": false
    },
    {
     "name": "고려제강",
-    "ret60": -0.7,
+    "ret60": 1.0,
     "times": 1,
     "primary": false
-   }
-  ],
-  "디지털자산": [
-   {
-    "name": "쿠콘",
-    "ret60": 23.2,
-    "times": 4,
-    "primary": true
-   },
-   {
-    "name": "파수AI",
-    "ret60": 215.3,
-    "times": 4,
-    "primary": true
-   },
-   {
-    "name": "한컴위드",
-    "ret60": 72.1,
-    "times": 4,
-    "primary": true
-   },
-   {
-    "name": "한국전자인증",
-    "ret60": 54.7,
-    "times": 4,
-    "primary": true
-   },
-   {
-    "name": "유수홀딩스",
-    "ret60": 91.5,
-    "times": 3,
-    "primary": true
    }
   ],
   "여행·레저": [
    {
     "name": "제주항공",
-    "ret60": 109.3,
+    "ret60": 110.5,
     "times": 6,
     "primary": true
    },
@@ -253,103 +474,295 @@
    },
    {
     "name": "AK홀딩스",
-    "ret60": 24.0,
+    "ret60": 27.7,
     "times": 4,
     "primary": true
    },
    {
     "name": "트리니티항공",
-    "ret60": 6.1,
+    "ret60": 5.6,
     "times": 3,
     "primary": true
    },
    {
     "name": "에어부산",
-    "ret60": 22.8,
+    "ret60": 30.8,
     "times": 2,
     "primary": true
    }
   ],
-  "정유·화학": [
+  "우주항공": [
    {
-    "name": "롯데케미칼",
-    "ret60": -7.7,
-    "times": 1,
-    "primary": false
+    "name": "하나에어로",
+    "ret60": 34.4,
+    "times": 5,
+    "primary": true
    },
    {
-    "name": "HD현대",
-    "ret60": -29.0,
-    "times": 1,
-    "primary": false
+    "name": "AP위성",
+    "ret60": 52.8,
+    "times": 6,
+    "primary": true
    },
    {
-    "name": "SK이노베이션",
-    "ret60": -38.0,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "S-Oil우",
-    "ret60": -27.9,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "S-Oil",
-    "ret60": -40.3,
-    "times": 1,
-    "primary": false
-   }
-  ],
-  "통신장비": [
-   {
-    "name": "에치에프알",
-    "ret60": 5.5,
+    "name": "미래에셋벤처투자",
+    "ret60": 25.8,
     "times": 3,
     "primary": true
    },
    {
-    "name": "쏘닉스",
-    "ret60": 33.3,
+    "name": "루미르",
+    "ret60": -10.1,
     "times": 3,
     "primary": true
    },
    {
-    "name": "LIG아큐버",
-    "ret60": 60.1,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "케이엠더블유",
+    "name": "컨텍",
     "ret60": 24.9,
+    "times": 5,
+    "primary": true
+   }
+  ],
+  "환경": [
+   {
+    "name": "나노",
+    "ret60": -40.9,
     "times": 2,
     "primary": true
    },
    {
-    "name": "케이앤에스아이앤씨",
-    "ret60": -31.3,
+    "name": "뉴보텍",
+    "ret60": -19.4,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "누리플랜",
+    "ret60": 6.7,
     "times": 3,
     "primary": false
+   },
+   {
+    "name": "깨끗한나라",
+    "ret60": 34.1,
+    "times": 2,
+    "primary": false
+   },
+   {
+    "name": "한국종합기술",
+    "ret60": -10.8,
+    "times": 2,
+    "primary": false
+   }
+  ],
+  "스마트폰 부품": [
+   {
+    "name": "신화콘텍",
+    "ret60": 14.6,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "웰킵스하이텍",
+    "ret60": 22.2,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "엑스플러스",
+    "ret60": -27.4,
+    "times": 6,
+    "primary": true
+   },
+   {
+    "name": "앤디포스",
+    "ret60": -45.4,
+    "times": 5,
+    "primary": true
+   },
+   {
+    "name": "와이엠티",
+    "ret60": -8.9,
+    "times": 4,
+    "primary": true
+   }
+  ],
+  "한진그룹(경영권 분쟁)": [
+   {
+    "name": "한진칼우",
+    "ret60": 105.6,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "한진칼",
+    "ret60": 23.3,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "한진",
+    "ret60": 38.6,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "대한항공우",
+    "ret60": 5.8,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "아시아나IDT",
+    "ret60": 20.3,
+    "times": 2,
+    "primary": true
+   }
+  ],
+  "반도체": [
+   {
+    "name": "세미파이브",
+    "ret60": 0.6,
+    "times": 6,
+    "primary": true
+   },
+   {
+    "name": "아이언디바이스",
+    "ret60": -11.3,
+    "times": 5,
+    "primary": true
+   },
+   {
+    "name": "오픈엣지테크놀로지",
+    "ret60": -15.9,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "테스",
+    "ret60": -35.0,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "윈팩",
+    "ret60": -13.1,
+    "times": 3,
+    "primary": true
+   }
+  ],
+  "제약·바이오": [
+   {
+    "name": "지니너스",
+    "ret60": 1.5,
+    "times": 7,
+    "primary": true
+   },
+   {
+    "name": "토모큐브",
+    "ret60": 39.5,
+    "times": 6,
+    "primary": true
+   },
+   {
+    "name": "펩트론",
+    "ret60": -26.1,
+    "times": 7,
+    "primary": true
+   },
+   {
+    "name": "아리바이오랩",
+    "ret60": 16.5,
+    "times": 9,
+    "primary": true
+   },
+   {
+    "name": "오가노이드사이언스",
+    "ret60": 27.2,
+    "times": 5,
+    "primary": true
+   }
+  ],
+  "LNG·가스": [
+   {
+    "name": "한텍",
+    "ret60": -30.9,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "큐로홀딩스",
+    "ret60": 20.3,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "비에이치아이",
+    "ret60": -20.5,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "케일럼",
+    "ret60": -14.7,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "디티에스",
+    "ret60": -57.2,
+    "times": 1,
+    "primary": false
+   }
+  ],
+  "보안": [
+   {
+    "name": "라온시큐어",
+    "ret60": 139.6,
+    "times": 11,
+    "primary": true
+   },
+   {
+    "name": "지니언스",
+    "ret60": 244.0,
+    "times": 11,
+    "primary": true
+   },
+   {
+    "name": "드림시큐리티",
+    "ret60": 32.3,
+    "times": 6,
+    "primary": true
+   },
+   {
+    "name": "아이씨티케이",
+    "ret60": 52.8,
+    "times": 9,
+    "primary": true
+   },
+   {
+    "name": "윈스테크넷",
+    "ret60": 139.7,
+    "times": 7,
+    "primary": true
    }
   ],
   "반도체 소부장": [
    {
     "name": "엑시콘",
-    "ret60": 38.1,
+    "ret60": 34.7,
     "times": 7,
     "primary": true
    },
    {
     "name": "티에프이",
-    "ret60": -9.4,
+    "ret60": -1.4,
     "times": 8,
     "primary": true
    },
    {
     "name": "오킨스전자",
-    "ret60": -44.2,
+    "ret60": -41.8,
     "times": 7,
     "primary": true
    },
@@ -361,457 +774,117 @@
    },
    {
     "name": "한양디지텍",
-    "ret60": -26.4,
+    "ret60": -23.0,
     "times": 8,
     "primary": true
-   }
-  ],
-  "신규상장": [
-   {
-    "name": "엔키화이트햇",
-    "ret60": null,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "데스틴파워",
-    "ret60": null,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "다비오",
-    "ret60": null,
-    "times": 1,
-    "primary": false
-   }
-  ],
-  "디스플레이": [
-   {
-    "name": "예선테크",
-    "ret60": 21.1,
-    "times": 7,
-    "primary": true
-   },
-   {
-    "name": "풍원정밀",
-    "ret60": 40.5,
-    "times": 3,
-    "primary": true
-   },
-   {
-    "name": "비아트론",
-    "ret60": 72.7,
-    "times": 5,
-    "primary": true
-   },
-   {
-    "name": "레이저쎌",
-    "ret60": -26.7,
-    "times": 3,
-    "primary": true
-   },
-   {
-    "name": "이엘피",
-    "ret60": 17.2,
-    "times": 2,
-    "primary": true
-   }
-  ],
-  "엔터·미디어": [
-   {
-    "name": "매드업",
-    "ret60": 82.8,
-    "times": 7,
-    "primary": true
-   },
-   {
-    "name": "엔키AX",
-    "ret60": -11.1,
-    "times": 7,
-    "primary": true
-   },
-   {
-    "name": "와이즈버즈",
-    "ret60": 147.7,
-    "times": 6,
-    "primary": true
-   },
-   {
-    "name": "차이커뮤니케이션",
-    "ret60": -8.2,
-    "times": 9,
-    "primary": true
-   },
-   {
-    "name": "자이언트스텝",
-    "ret60": 78.1,
-    "times": 7,
-    "primary": true
-   }
-  ],
-  "양자컴퓨터": [
-   {
-    "name": "엑스게이트",
-    "ret60": 85.6,
-    "times": 3,
-    "primary": true
-   },
-   {
-    "name": "코위버",
-    "ret60": 52.4,
-    "times": 3,
-    "primary": true
-   },
-   {
-    "name": "라닉스",
-    "ret60": 8.9,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "우리로",
-    "ret60": -7.5,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "한국첨단소재",
-    "ret60": -17.0,
-    "times": 2,
-    "primary": false
-   }
-  ],
-  "패션·의류": [
-   {
-    "name": "배럴",
-    "ret60": -5.1,
-    "times": 3,
-    "primary": true
-   },
-   {
-    "name": "온타이드",
-    "ret60": -2.3,
-    "times": 3,
-    "primary": true
-   },
-   {
-    "name": "형지I&C",
-    "ret60": 16.2,
-    "times": 7,
-    "primary": true
-   },
-   {
-    "name": "윙스풋",
-    "ret60": -35.5,
-    "times": 3,
-    "primary": true
-   },
-   {
-    "name": "형지글로벌",
-    "ret60": null,
-    "times": 4,
-    "primary": true
-   }
-  ],
-  "광통신": [
-   {
-    "name": "우리넷",
-    "ret60": 26.6,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "RF머트리얼즈",
-    "ret60": -27.1,
-    "times": 4,
-    "primary": true
-   },
-   {
-    "name": "RFHIC",
-    "ret60": 35.9,
-    "times": 4,
-    "primary": true
-   },
-   {
-    "name": "한국첨단소재",
-    "ret60": -17.0,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "대한광통신",
-    "ret60": -21.4,
-    "times": 3,
-    "primary": true
-   }
-  ],
-  "조선": [
-   {
-    "name": "에스앤더블류",
-    "ret60": -11.8,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "범한퓨얼셀",
-    "ret60": -30.3,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "동방선기",
-    "ret60": -14.4,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "현대힘스",
-    "ret60": -21.3,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "한화오션",
-    "ret60": -36.1,
-    "times": 1,
-    "primary": false
-   }
-  ],
-  "창투사": [
-   {
-    "name": "미래에셋벤처투자",
-    "ret60": 21.8,
-    "times": 2,
-    "primary": false
-   },
-   {
-    "name": "아주IB투자",
-    "ret60": -3.1,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "GMI벤처",
-    "ret60": -17.7,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "스톤브릿지벤처스",
-    "ret60": 4.3,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "TS인베스트먼트",
-    "ret60": -23.3,
-    "times": 1,
-    "primary": false
    }
   ],
   "음식료": [
    {
     "name": "뉴온",
-    "ret60": -12.2,
+    "ret60": -2.5,
     "times": 3,
     "primary": true
    },
    {
     "name": "오에스피",
-    "ret60": -28.1,
+    "ret60": -32.1,
     "times": 2,
     "primary": true
    },
    {
     "name": "휴럼",
-    "ret60": -56.4,
+    "ret60": -56.8,
     "times": 2,
     "primary": true
    },
    {
     "name": "네오크레마",
-    "ret60": -20.9,
+    "ret60": -21.3,
     "times": 2,
     "primary": true
    },
    {
     "name": "비엘팜텍",
-    "ret60": -29.6,
+    "ret60": -28.7,
     "times": 2,
     "primary": false
    }
   ],
-  "의료AI·의료기기": [
+  "교육": [
    {
-    "name": "큐리오시스",
-    "ret60": 226.0,
-    "times": 10,
-    "primary": true
-   },
-   {
-    "name": "쓰리빌리언",
-    "ret60": 112.0,
-    "times": 7,
-    "primary": true
-   },
-   {
-    "name": "씨어스",
-    "ret60": -11.5,
-    "times": 8,
-    "primary": true
-   },
-   {
-    "name": "아이빔테크놀로지",
-    "ret60": -8.5,
-    "times": 5,
-    "primary": true
-   },
-   {
-    "name": "루닛",
-    "ret60": 87.4,
-    "times": 7,
-    "primary": true
-   }
-  ],
-  "반도체": [
-   {
-    "name": "세미파이브",
-    "ret60": 1.8,
-    "times": 6,
-    "primary": true
-   },
-   {
-    "name": "아이언디바이스",
-    "ret60": -10.5,
-    "times": 5,
-    "primary": true
-   },
-   {
-    "name": "오픈엣지테크놀로지",
-    "ret60": -17.8,
-    "times": 3,
-    "primary": true
-   },
-   {
-    "name": "테스",
-    "ret60": -36.7,
-    "times": 3,
-    "primary": true
-   },
-   {
-    "name": "윈팩",
-    "ret60": -18.9,
-    "times": 3,
-    "primary": true
-   }
-  ],
-  "자동차 부품": [
-   {
-    "name": "네오오토",
-    "ret60": 43.4,
-    "times": 6,
-    "primary": true
-   },
-   {
-    "name": "화신정공",
-    "ret60": 3.5,
-    "times": 4,
-    "primary": true
-   },
-   {
-    "name": "우신시스템",
-    "ret60": 21.6,
+    "name": "유비온",
+    "ret60": -20.6,
     "times": 2,
     "primary": true
    },
    {
-    "name": "오리엔트정공",
-    "ret60": -17.0,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "그리드위즈",
-    "ret60": -1.6,
-    "times": 2,
-    "primary": true
-   }
-  ],
-  "보험": [
-   {
-    "name": "현대해상",
-    "ret60": -5.3,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "한화손해보험",
-    "ret60": -2.6,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "삼성화재",
-    "ret60": -10.0,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "미래에셋생명",
-    "ret60": 5.8,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "롯데손해보험",
-    "ret60": 29.7,
-    "times": 1,
-    "primary": false
-   }
-  ],
-  "스마트폰 부품": [
-   {
-    "name": "웰킵스하이텍",
-    "ret60": 26.4,
-    "times": 3,
-    "primary": true
-   },
-   {
-    "name": "엑스플러스",
+    "name": "데이원컴퍼니",
     "ret60": -33.4,
-    "times": 6,
-    "primary": true
+    "times": 1,
+    "primary": false
    },
    {
-    "name": "앤디포스",
-    "ret60": -42.0,
-    "times": 5,
-    "primary": true
+    "name": "이퓨쳐",
+    "ret60": -5.7,
+    "times": 1,
+    "primary": false
    },
    {
-    "name": "자화전자",
-    "ret60": -4.4,
-    "times": 3,
-    "primary": true
+    "name": "에이럭스",
+    "ret60": -12.4,
+    "times": 1,
+    "primary": false
    },
    {
-    "name": "MSDI",
-    "ret60": -13.8,
-    "times": 4,
-    "primary": true
+    "name": "크레버스",
+    "ret60": -4.0,
+    "times": 1,
+    "primary": false
+   }
+  ],
+  "조선": [
+   {
+    "name": "에스앤더블류",
+    "ret60": -9.4,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "범한퓨얼셀",
+    "ret60": -29.5,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "동방선기",
+    "ret60": -13.5,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "현대힘스",
+    "ret60": -20.7,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "한화오션",
+    "ret60": -33.9,
+    "times": 1,
+    "primary": false
    }
   ],
   "전자부품": [
    {
     "name": "심텍홀딩스",
-    "ret60": 65.2,
+    "ret60": 64.5,
     "times": 4,
     "primary": true
    },
    {
     "name": "아모텍",
-    "ret60": -33.8,
+    "ret60": -29.7,
     "times": 3,
     "primary": true
    },
@@ -829,470 +902,330 @@
    },
    {
     "name": "덕우전자",
-    "ret60": -6.4,
+    "ret60": -5.9,
     "times": 2,
     "primary": true
    }
   ],
-  "남북경협": [
+  "2차전지": [
    {
-    "name": "좋은사람들",
-    "ret60": -1.5,
-    "times": 2,
+    "name": "더블유씨피",
+    "ret60": -60.3,
+    "times": 7,
     "primary": true
    },
    {
-    "name": "일신석재",
-    "ret60": -35.2,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "인디에프",
-    "ret60": -36.5,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "웹스",
-    "ret60": 40.3,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "양지사",
-    "ret60": 11.9,
-    "times": 2,
-    "primary": true
-   }
-  ],
-  "호남 반도체 클러스터": [
-   {
-    "name": "서산",
-    "ret60": -4.8,
-    "times": 3,
-    "primary": true
-   },
-   {
-    "name": "강동씨앤엘",
-    "ret60": -27.7,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "HC보광산업",
-    "ret60": -2.4,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "유신",
-    "ret60": 6.9,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "동양파일",
-    "ret60": -23.3,
-    "times": 1,
-    "primary": false
-   }
-  ],
-  "우선주 급등": [
-   {
-    "name": "깨끗한나라우",
-    "ret60": 94.1,
-    "times": 5,
-    "primary": true
-   },
-   {
-    "name": "동양2우B",
-    "ret60": -72.4,
+    "name": "레이크머티리얼즈",
+    "ret60": 20.5,
     "times": 4,
     "primary": true
    },
    {
-    "name": "티와이홀딩스우",
-    "ret60": 2.2,
-    "times": 3,
+    "name": "케이지에이",
+    "ret60": -45.9,
+    "times": 4,
     "primary": true
    },
    {
-    "name": "계양전기우",
-    "ret60": 3.0,
-    "times": 3,
+    "name": "이수스페셜티케미컬",
+    "ret60": 38.5,
+    "times": 5,
     "primary": true
    },
    {
-    "name": "한진칼우",
-    "ret60": 102.3,
-    "times": 3,
+    "name": "롯데에너지머티리얼즈",
+    "ret60": 6.9,
+    "times": 5,
     "primary": true
    }
   ],
-  "두산그룹주": [
+  "화장품": [
    {
-    "name": "두산우",
-    "ret60": -52.7,
-    "times": 1,
-    "primary": false
+    "name": "아우딘퓨쳐스",
+    "ret60": -7.5,
+    "times": 5,
+    "primary": true
    },
    {
-    "name": "두산2우B",
-    "ret60": -47.0,
-    "times": 1,
-    "primary": false
+    "name": "한국화장품제조",
+    "ret60": -14.9,
+    "times": 5,
+    "primary": true
+   },
+   {
+    "name": "헝셩그룹",
+    "ret60": -46.7,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "아로마티카",
+    "ret60": -21.4,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "진코스텍",
+    "ret60": -47.1,
+    "times": 2,
+    "primary": true
    }
   ],
   "수소": [
    {
     "name": "티앤이코리아",
-    "ret60": 16.5,
+    "ret60": 6.7,
     "times": 3,
     "primary": true
    },
    {
     "name": "미코",
-    "ret60": -5.4,
+    "ret60": -2.9,
     "times": 3,
     "primary": true
    },
    {
     "name": "엘티씨",
-    "ret60": -6.8,
+    "ret60": -1.1,
     "times": 3,
     "primary": true
    },
    {
     "name": "두산퓨얼셀",
-    "ret60": -40.4,
+    "ret60": -38.3,
     "times": 2,
     "primary": true
    },
    {
     "name": "코세스",
-    "ret60": -4.3,
+    "ret60": -7.1,
     "times": 2,
     "primary": false
    }
   ],
-  "제약·바이오": [
+  "건설": [
    {
-    "name": "지니너스",
-    "ret60": 47.3,
-    "times": 8,
+    "name": "천일고속",
+    "ret60": 66.0,
+    "times": 5,
     "primary": true
    },
    {
-    "name": "펩트론",
-    "ret60": -29.7,
-    "times": 7,
-    "primary": true
-   },
-   {
-    "name": "아리바이오랩",
-    "ret60": 35.3,
-    "times": 9,
-    "primary": true
-   },
-   {
-    "name": "프리시젼바이오",
-    "ret60": -10.0,
-    "times": 9,
-    "primary": true
-   },
-   {
-    "name": "큐리언트",
-    "ret60": -5.1,
-    "times": 8,
-    "primary": true
-   }
-  ],
-  "유리기판": [
-   {
-    "name": "태성",
-    "ret60": -0.2,
-    "times": 2,
-    "primary": false
-   },
-   {
-    "name": "나인테크",
-    "ret60": -6.2,
-    "times": 2,
-    "primary": false
-   },
-   {
-    "name": "성호전자",
-    "ret60": -30.8,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "한빛레이저",
-    "ret60": 0.9,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "필옵틱스",
-    "ret60": -23.2,
-    "times": 1,
-    "primary": false
-   }
-  ],
-  "원전·에너지": [
-   {
-    "name": "원일티엔아이",
-    "ret60": -14.0,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "한전기술",
-    "ret60": -41.8,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "태광",
-    "ret60": -4.9,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "오르비텍",
-    "ret60": -22.8,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "성광벤드",
-    "ret60": -25.1,
-    "times": 1,
-    "primary": false
-   }
-  ],
-  "지주사": [
-   {
-    "name": "하림지주",
-    "ret60": 9.6,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "롯데지주",
-    "ret60": 10.5,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "HD현대",
-    "ret60": -29.0,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "GS",
-    "ret60": -36.7,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "DL",
-    "ret60": -8.1,
-    "times": 1,
-    "primary": false
-   }
-  ],
-  "게임": [
-   {
-    "name": "위메이드맥스",
-    "ret60": 4.8,
-    "times": 4,
-    "primary": true
-   },
-   {
-    "name": "썸에이지",
-    "ret60": 302.0,
-    "times": 4,
-    "primary": true
-   },
-   {
-    "name": "모비릭스",
-    "ret60": 39.2,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "티쓰리",
-    "ret60": 2.5,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "시프트업",
-    "ret60": -11.3,
-    "times": 1,
-    "primary": false
-   }
-  ],
-  "교육": [
-   {
-    "name": "유비온",
-    "ret60": -17.3,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "데이원컴퍼니",
-    "ret60": -32.4,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "이퓨쳐",
-    "ret60": 7.9,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "에이럭스",
-    "ret60": -12.2,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "크레버스",
-    "ret60": -5.2,
-    "times": 1,
-    "primary": false
-   }
-  ],
-  "LNG·가스": [
-   {
-    "name": "한텍",
-    "ret60": -34.4,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "큐로홀딩스",
-    "ret60": 14.1,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "비에이치아이",
-    "ret60": -25.9,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "케일럼",
-    "ret60": -15.0,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "디티에스",
-    "ret60": -58.0,
-    "times": 1,
-    "primary": false
-   }
-  ],
-  "방산·우주항공": [
-   {
-    "name": "티앤이코리아",
-    "ret60": 16.5,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "이노스페이스",
-    "ret60": -23.0,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "대동기어",
-    "ret60": -58.7,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "LIG아큐버",
-    "ret60": 60.1,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "LIG디펜스앤에어로스페이스",
-    "ret60": -38.8,
-    "times": 1,
-    "primary": false
-   }
-  ],
-  "비철금속": [
-   {
-    "name": "서원",
-    "ret60": -7.4,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "EG",
-    "ret60": -13.0,
-    "times": 2,
-    "primary": false
-   },
-   {
-    "name": "엔젯",
-    "ret60": 29.5,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "삼아알미늄",
-    "ret60": 3.9,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "고려아연",
-    "ret60": -11.7,
-    "times": 1,
-    "primary": false
-   }
-  ],
-  "보안": [
-   {
-    "name": "지니언스",
-    "ret60": 239.5,
-    "times": 11,
-    "primary": true
-   },
-   {
-    "name": "드림시큐리티",
-    "ret60": 45.6,
+    "name": "동양고속",
+    "ret60": 47.9,
     "times": 6,
     "primary": true
    },
    {
-    "name": "라온시큐어",
-    "ret60": 129.8,
-    "times": 10,
+    "name": "대림통상",
+    "ret60": -11.8,
+    "times": 5,
     "primary": true
    },
    {
-    "name": "아이씨티케이",
-    "ret60": 74.6,
+    "name": "삼표시멘트",
+    "ret60": 5.7,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "계룡건설",
+    "ret60": 34.8,
+    "times": 3,
+    "primary": true
+   }
+  ],
+  "광통신": [
+   {
+    "name": "우리넷",
+    "ret60": 19.4,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "RF머트리얼즈",
+    "ret60": -25.2,
+    "times": 4,
+    "primary": true
+   },
+   {
+    "name": "RFHIC",
+    "ret60": 52.8,
+    "times": 4,
+    "primary": true
+   },
+   {
+    "name": "한국첨단소재",
+    "ret60": -18.4,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "대한광통신",
+    "ret60": -18.7,
+    "times": 3,
+    "primary": true
+   }
+  ],
+  "한화 본주·우선주": [
+   {
+    "name": "한화3우B",
+    "ret60": -26.7,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "한화",
+    "ret60": -25.2,
+    "times": 1,
+    "primary": false
+   }
+  ],
+  "엔터·미디어": [
+   {
+    "name": "매드업",
+    "ret60": 59.3,
+    "times": 7,
+    "primary": true
+   },
+   {
+    "name": "엔키AX",
+    "ret60": -17.5,
+    "times": 7,
+    "primary": true
+   },
+   {
+    "name": "와이즈버즈",
+    "ret60": 144.1,
+    "times": 6,
+    "primary": true
+   },
+   {
+    "name": "차이커뮤니케이션",
+    "ret60": -16.3,
     "times": 9,
     "primary": true
    },
    {
-    "name": "윈스테크넷",
-    "ret60": 140.7,
+    "name": "자이언트스텝",
+    "ret60": 84.0,
     "times": 7,
+    "primary": true
+   }
+  ],
+  "패션·의류": [
+   {
+    "name": "배럴",
+    "ret60": -0.6,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "온타이드",
+    "ret60": -6.8,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "형지I&C",
+    "ret60": 16.2,
+    "times": 7,
+    "primary": true
+   },
+   {
+    "name": "윙스풋",
+    "ret60": -31.7,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "형지글로벌",
+    "ret60": null,
+    "times": 4,
+    "primary": true
+   }
+  ],
+  "전력기기·전선": [
+   {
+    "name": "효성중공업",
+    "ret60": -20.5,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "대원전선우",
+    "ret60": -6.3,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "가온전선",
+    "ret60": -23.1,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "지투파워",
+    "ret60": -11.4,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "대한전선",
+    "ret60": -29.1,
+    "times": 1,
+    "primary": false
+   }
+  ],
+  "진양그룹주": [
+   {
+    "name": "진양폴리",
+    "ret60": 144.2,
+    "times": 4,
+    "primary": true
+   },
+   {
+    "name": "진양화학",
+    "ret60": 292.3,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "진양산업",
+    "ret60": 101.9,
+    "times": 1,
+    "primary": false
+   }
+  ],
+  "디지털자산": [
+   {
+    "name": "쿠콘",
+    "ret60": 17.7,
+    "times": 4,
+    "primary": true
+   },
+   {
+    "name": "파수AI",
+    "ret60": 194.7,
+    "times": 4,
+    "primary": true
+   },
+   {
+    "name": "한컴위드",
+    "ret60": 65.2,
+    "times": 4,
+    "primary": true
+   },
+   {
+    "name": "한국전자인증",
+    "ret60": 46.0,
+    "times": 4,
+    "primary": true
+   },
+   {
+    "name": "누리플렉스",
+    "ret60": -42.8,
+    "times": 3,
     "primary": true
    }
   ],
@@ -1305,117 +1238,309 @@
    },
    {
     "name": "이렘",
-    "ret60": -38.4,
+    "ret60": -48.3,
     "times": 2,
     "primary": true
    },
    {
     "name": "KBI동양철관",
-    "ret60": 12.8,
+    "ret60": 9.5,
     "times": 3,
     "primary": true
    },
    {
     "name": "하이스틸",
-    "ret60": -14.1,
+    "ret60": -13.6,
     "times": 2,
     "primary": true
    },
    {
     "name": "현대제철",
-    "ret60": -2.7,
+    "ret60": 2.1,
     "times": 2,
     "primary": true
    }
   ],
-  "제지·포장": [
+  "방산": [
    {
-    "name": "한국제지",
-    "ret60": -35.2,
+    "name": "엠앤씨솔루션",
+    "ret60": -14.9,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "니어스랩",
+    "ret60": -73.2,
+    "times": 1,
+    "primary": true
+   },
+   {
+    "name": "포메탈",
+    "ret60": 50.3,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "스페코",
+    "ret60": -41.2,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "빅텍",
+    "ret60": -1.4,
+    "times": 2,
+    "primary": true
+   }
+  ],
+  "신규상장": [
+   {
+    "name": "엔키화이트햇",
+    "ret60": null,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "엠디에스코리아",
+    "ret60": null,
     "times": 1,
     "primary": false
    },
    {
-    "name": "태림포장",
-    "ret60": -21.5,
+    "name": "데스틴파워",
+    "ret60": null,
     "times": 1,
     "primary": false
    },
    {
-    "name": "한창제지",
-    "ret60": -15.9,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "깨끗한나라",
-    "ret60": 34.7,
+    "name": "다비오",
+    "ret60": null,
     "times": 1,
     "primary": false
    }
   ],
-  "자율주행": [
+  "우선주 급등": [
    {
-    "name": "퓨런티어",
-    "ret60": -14.7,
-    "times": 1,
-    "primary": false
+    "name": "깨끗한나라우",
+    "ret60": 83.3,
+    "times": 5,
+    "primary": true
    },
    {
-    "name": "인포뱅크",
-    "ret60": -19.7,
-    "times": 1,
-    "primary": false
+    "name": "동양2우B",
+    "ret60": -72.4,
+    "times": 4,
+    "primary": true
    },
    {
-    "name": "에이테크솔루션",
-    "ret60": -10.0,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "스마트레이더시스템",
-    "ret60": -6.9,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "모트렉스",
-    "ret60": -9.8,
-    "times": 1,
-    "primary": false
-   }
-  ],
-  "전력기기·전선": [
-   {
-    "name": "효성중공업",
-    "ret60": -24.6,
+    "name": "티와이홀딩스우",
+    "ret60": 1.0,
     "times": 3,
     "primary": true
    },
    {
-    "name": "대원전선우",
-    "ret60": -9.6,
-    "times": 2,
+    "name": "계양전기우",
+    "ret60": 2.4,
+    "times": 3,
     "primary": true
    },
    {
-    "name": "가온전선",
-    "ret60": -29.2,
-    "times": 2,
+    "name": "한진칼우",
+    "ret60": 105.6,
+    "times": 3,
     "primary": true
-   },
+   }
+  ],
+  "반도체 후공정": [
    {
-    "name": "지투파워",
-    "ret60": -19.4,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "대한전선",
-    "ret60": -34.9,
+    "name": "한양디지텍",
+    "ret60": -23.0,
     "times": 1,
     "primary": false
+   },
+   {
+    "name": "윈팩",
+    "ret60": -13.1,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "와이씨켐",
+    "ret60": -17.7,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "에이팩트",
+    "ret60": -25.8,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "MSDI",
+    "ret60": -17.5,
+    "times": 1,
+    "primary": false
+   }
+  ],
+  "창투사": [
+   {
+    "name": "미래에셋벤처투자",
+    "ret60": 25.8,
+    "times": 2,
+    "primary": false
+   },
+   {
+    "name": "아주IB투자",
+    "ret60": 9.4,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "GMI벤처",
+    "ret60": -15.3,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "스톤브릿지벤처스",
+    "ret60": 5.7,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "TS인베스트먼트",
+    "ret60": -22.7,
+    "times": 1,
+    "primary": false
+   }
+  ],
+  "보험": [
+   {
+    "name": "현대해상",
+    "ret60": -5.2,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "한화손해보험",
+    "ret60": null,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "삼성화재",
+    "ret60": -9.3,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "미래에셋생명",
+    "ret60": 10.3,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "롯데손해보험",
+    "ret60": 29.5,
+    "times": 1,
+    "primary": false
+   }
+  ],
+  "비철금속": [
+   {
+    "name": "고려아연",
+    "ret60": -0.5,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "서원",
+    "ret60": -6.7,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "EG",
+    "ret60": -7.5,
+    "times": 2,
+    "primary": false
+   },
+   {
+    "name": "현대비앤지스틸",
+    "ret60": 8.3,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "유니온머티리얼",
+    "ret60": -11.7,
+    "times": 1,
+    "primary": false
+   }
+  ],
+  "남북경협": [
+   {
+    "name": "좋은사람들",
+    "ret60": 2.7,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "인디에프",
+    "ret60": -30.1,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "일신석재",
+    "ret60": -35.1,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "웹스",
+    "ret60": 39.8,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "양지사",
+    "ret60": 5.8,
+    "times": 2,
+    "primary": true
+   }
+  ],
+  "의료AI·의료기기": [
+   {
+    "name": "큐리오시스",
+    "ret60": 201.6,
+    "times": 10,
+    "primary": true
+   },
+   {
+    "name": "쓰리빌리언",
+    "ret60": 54.9,
+    "times": 6,
+    "primary": true
+   },
+   {
+    "name": "씨어스",
+    "ret60": -20.8,
+    "times": 7,
+    "primary": true
+   },
+   {
+    "name": "아이빔테크놀로지",
+    "ret60": -3.9,
+    "times": 4,
+    "primary": true
+   },
+   {
+    "name": "루닛",
+    "ret60": 46.3,
+    "times": 6,
+    "primary": true
    }
   ],
   "로봇": [
@@ -1426,436 +1551,371 @@
     "primary": true
    },
    {
+    "name": "벡트로보틱스",
+    "ret60": -26.2,
+    "times": 5,
+    "primary": true
+   },
+   {
     "name": "삼현",
-    "ret60": 49.3,
+    "ret60": 51.4,
     "times": 6,
     "primary": true
    },
    {
     "name": "빅웨이브로보틱스",
-    "ret60": 1.8,
+    "ret60": -1.8,
     "times": 8,
     "primary": true
    },
    {
     "name": "피앤에스로보틱스",
-    "ret60": 10.4,
+    "ret60": 11.5,
     "times": 7,
     "primary": true
-   },
-   {
-    "name": "래블업",
-    "ret60": 27.0,
-    "times": 4,
-    "primary": true
    }
   ],
-  "한화 본주·우선주": [
+  "호남 반도체 클러스터": [
    {
-    "name": "한화3우B",
-    "ret60": -28.6,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "한화",
-    "ret60": -26.0,
-    "times": 1,
-    "primary": false
-   }
-  ],
-  "환경": [
-   {
-    "name": "나노",
-    "ret60": -40.8,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "뉴보텍",
-    "ret60": -23.8,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "누리플랜",
-    "ret60": 15.3,
+    "name": "서산",
+    "ret60": -8.4,
     "times": 3,
+    "primary": true
+   },
+   {
+    "name": "강동씨앤엘",
+    "ret60": -28.8,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "HC보광산업",
+    "ret60": 0.2,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "유신",
+    "ret60": 7.6,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "동양파일",
+    "ret60": -29.2,
+    "times": 1,
+    "primary": false
+   }
+  ],
+  "방산·우주항공": [
+   {
+    "name": "티앤이코리아",
+    "ret60": 6.7,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "이노스페이스",
+    "ret60": -26.3,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "대동기어",
+    "ret60": -56.3,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "LIG아큐버",
+    "ret60": 69.9,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "LIG디펜스앤에어로스페이스",
+    "ret60": -36.4,
+    "times": 1,
+    "primary": false
+   }
+  ],
+  "제지·포장": [
+   {
+    "name": "한국제지",
+    "ret60": -36.6,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "태림포장",
+    "ret60": -21.1,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "한창제지",
+    "ret60": -18.4,
+    "times": 1,
     "primary": false
    },
    {
     "name": "깨끗한나라",
-    "ret60": 34.7,
-    "times": 2,
-    "primary": false
-   },
-   {
-    "name": "한국종합기술",
-    "ret60": -13.4,
-    "times": 2,
-    "primary": false
-   }
-  ],
-  "2차전지": [
-   {
-    "name": "더블유씨피",
-    "ret60": -42.9,
-    "times": 7,
-    "primary": true
-   },
-   {
-    "name": "케이지에이",
-    "ret60": -45.1,
-    "times": 4,
-    "primary": true
-   },
-   {
-    "name": "레이크머티리얼즈",
-    "ret60": 21.1,
-    "times": 4,
-    "primary": true
-   },
-   {
-    "name": "이수스페셜티케미컬",
-    "ret60": 38.2,
-    "times": 5,
-    "primary": true
-   },
-   {
-    "name": "롯데에너지머티리얼즈",
-    "ret60": 11.2,
-    "times": 5,
-    "primary": true
-   }
-  ],
-  "반도체 후공정": [
-   {
-    "name": "한양디지텍",
-    "ret60": -26.4,
+    "ret60": 34.1,
     "times": 1,
-    "primary": false
-   },
-   {
-    "name": "윈팩",
-    "ret60": -18.9,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "와이씨켐",
-    "ret60": -19.7,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "에이팩트",
-    "ret60": -30.7,
-    "times": 1,
-    "primary": false
-   },
-   {
-    "name": "MSDI",
-    "ret60": -13.8,
-    "times": 1,
-    "primary": false
-   }
-  ],
-  "정치 테마(오세훈)": [
-   {
-    "name": "진양화학",
-    "ret60": 422.9,
-    "times": 3,
-    "primary": true
-   },
-   {
-    "name": "진양폴리",
-    "ret60": 197.6,
-    "times": 3,
-    "primary": true
-   },
-   {
-    "name": "진양산업",
-    "ret60": 127.8,
-    "times": 2,
-    "primary": true
-   }
-  ],
-  "한진그룹(경영권 분쟁)": [
-   {
-    "name": "한진칼우",
-    "ret60": 102.3,
-    "times": 3,
-    "primary": true
-   },
-   {
-    "name": "한진칼",
-    "ret60": 20.6,
-    "times": 3,
-    "primary": true
-   },
-   {
-    "name": "한진",
-    "ret60": 41.1,
-    "times": 3,
-    "primary": true
-   },
-   {
-    "name": "대한항공우",
-    "ret60": 5.8,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "아시아나IDT",
-    "ret60": 20.2,
-    "times": 2,
-    "primary": true
-   }
-  ],
-  "진양그룹주": [
-   {
-    "name": "진양폴리",
-    "ret60": 197.6,
-    "times": 4,
-    "primary": true
-   },
-   {
-    "name": "진양화학",
-    "ret60": 422.9,
-    "times": 3,
-    "primary": true
-   },
-   {
-    "name": "진양산업",
-    "ret60": 127.8,
-    "times": 1,
-    "primary": false
-   }
-  ],
-  "태양광": [
-   {
-    "name": "에이전트AI",
-    "ret60": -20.5,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "OCI홀딩스",
-    "ret60": -12.9,
-    "times": 3,
-    "primary": true
-   },
-   {
-    "name": "한화솔루션우",
-    "ret60": -18.4,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "대명에너지",
-    "ret60": 4.0,
-    "times": 2,
-    "primary": false
-   },
-   {
-    "name": "한화솔루션",
-    "ret60": -24.3,
-    "times": 2,
     "primary": false
    }
   ],
   "AI 소프트웨어": [
    {
     "name": "버넥트",
-    "ret60": 6.7,
+    "ret60": 1.2,
     "times": 4,
     "primary": true
    },
    {
     "name": "안랩",
-    "ret60": 377.6,
+    "ret60": 371.1,
     "times": 4,
     "primary": true
    },
    {
     "name": "휴네시온",
-    "ret60": 75.5,
+    "ret60": 63.6,
     "times": 4,
     "primary": true
    },
    {
     "name": "인티큐브",
-    "ret60": 32.1,
+    "ret60": 35.4,
     "times": 6,
     "primary": true
    },
    {
     "name": "E8",
-    "ret60": -28.0,
+    "ret60": -21.6,
     "times": 4,
     "primary": true
    }
   ],
-  "방산": [
+  "양자컴퓨터": [
    {
-    "name": "엠앤씨솔루션",
-    "ret60": -14.2,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "니어스랩",
-    "ret60": -73.9,
-    "times": 1,
-    "primary": true
-   },
-   {
-    "name": "포메탈",
-    "ret60": 63.8,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "스페코",
-    "ret60": -41.6,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "빅텍",
-    "ret60": -1.0,
-    "times": 2,
-    "primary": true
-   }
-  ],
-  "건설": [
-   {
-    "name": "천일고속",
-    "ret60": 62.0,
-    "times": 5,
-    "primary": true
-   },
-   {
-    "name": "동양고속",
-    "ret60": 51.8,
-    "times": 6,
-    "primary": true
-   },
-   {
-    "name": "대림통상",
-    "ret60": -11.5,
-    "times": 5,
-    "primary": true
-   },
-   {
-    "name": "유니온",
-    "ret60": -2.9,
-    "times": 2,
-    "primary": true
-   },
-   {
-    "name": "조이웍스앤코",
-    "ret60": -4.0,
+    "name": "엑스게이트",
+    "ret60": 58.6,
     "times": 3,
     "primary": true
+   },
+   {
+    "name": "코위버",
+    "ret60": 44.1,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "라닉스",
+    "ret60": 3.1,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "우리로",
+    "ret60": -6.4,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "한국첨단소재",
+    "ret60": -18.4,
+    "times": 2,
+    "primary": false
+   }
+  ],
+  "통신장비": [
+   {
+    "name": "쏘닉스",
+    "ret60": 48.6,
+    "times": 4,
+    "primary": true
+   },
+   {
+    "name": "에치에프알",
+    "ret60": 14.8,
+    "times": 3,
+    "primary": true
+   },
+   {
+    "name": "LIG아큐버",
+    "ret60": 69.9,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "케이엠더블유",
+    "ret60": 34.7,
+    "times": 2,
+    "primary": true
+   },
+   {
+    "name": "케이앤에스아이앤씨",
+    "ret60": -29.8,
+    "times": 3,
+    "primary": false
+   }
+  ],
+  "두산그룹주": [
+   {
+    "name": "두산우",
+    "ret60": -49.4,
+    "times": 1,
+    "primary": false
+   },
+   {
+    "name": "두산2우B",
+    "ret60": -47.8,
+    "times": 1,
+    "primary": false
    }
   ]
  },
  "ranking": [
   {
-   "theme": "보안",
-   "score": 1.17,
-   "why": "최근20일 주도 11회 · 미국 짝 -0.5% (연관 약함) · 전날 넥장 +2.6% · 최근 5일 중 3일 3종목 이상 급등",
-   "similar": [
-    "통신장비",
-    "환경"
-   ],
-   "basket": [
-    "지니언스",
-    "드림시큐리티",
-    "라온시큐어",
-    "아이씨티케이",
-    "윈스테크넷"
-   ],
-   "basket_detail": [
-    {
-     "name": "지니언스",
-     "ret60": 239.5,
-     "times": 11,
-     "primary": true
-    },
-    {
-     "name": "드림시큐리티",
-     "ret60": 45.6,
-     "times": 6,
-     "primary": true
-    },
-    {
-     "name": "라온시큐어",
-     "ret60": 129.8,
-     "times": 10,
-     "primary": true
-    },
-    {
-     "name": "아이씨티케이",
-     "ret60": 74.6,
-     "times": 9,
-     "primary": true
-    },
-    {
-     "name": "윈스테크넷",
-     "ret60": 140.7,
-     "times": 7,
-     "primary": true
-    }
-   ],
-   "leader_keep": 0.14
-  },
-  {
    "theme": "제약·바이오",
-   "score": 0.6,
-   "why": "최근20일 주도 8회 · 미국 짝 -0.6% (연관 약함) · 전날 주도 (2년 기록 이어짐 효과 +13%p) · 최근 5일 중 5일 3종목 이상 급등",
+   "score": 0.9,
+   "why": "최근20일 주도 8회 · 미국 짝 +0.8% (연관 약함) · 전날 넥장 +1.2% · 전날 주도 (2년 기록 이어짐 효과 +13%p) · 최근 5일 중 5일 3종목 이상 급등",
    "similar": [],
    "basket": [
     "지니너스",
+    "토모큐브",
     "펩트론",
     "아리바이오랩",
-    "프리시젼바이오",
-    "큐리언트"
+    "오가노이드사이언스"
    ],
    "basket_detail": [
     {
      "name": "지니너스",
-     "ret60": 47.3,
-     "times": 8,
+     "ret60": 1.5,
+     "times": 7,
+     "primary": true
+    },
+    {
+     "name": "토모큐브",
+     "ret60": 39.5,
+     "times": 6,
      "primary": true
     },
     {
      "name": "펩트론",
-     "ret60": -29.7,
+     "ret60": -26.1,
      "times": 7,
      "primary": true
     },
     {
      "name": "아리바이오랩",
-     "ret60": 35.3,
+     "ret60": 16.5,
      "times": 9,
      "primary": true
     },
     {
-     "name": "프리시젼바이오",
-     "ret60": -10.0,
-     "times": 9,
-     "primary": true
-    },
-    {
-     "name": "큐리언트",
-     "ret60": -5.1,
-     "times": 8,
+     "name": "오가노이드사이언스",
+     "ret60": 27.2,
+     "times": 5,
      "primary": true
     }
    ],
    "leader_keep": 0.05
+  },
+  {
+   "theme": "보안",
+   "score": 0.71,
+   "why": "최근20일 주도 11회 · 미국 짝 +1.2% (연관 약함) · 전날 주도 (2년 기록 이어짐 효과 +14%p) · 최근 5일 중 4일 3종목 이상 급등",
+   "similar": [
+    "통신장비"
+   ],
+   "basket": [
+    "라온시큐어",
+    "지니언스",
+    "드림시큐리티",
+    "아이씨티케이",
+    "윈스테크넷"
+   ],
+   "basket_detail": [
+    {
+     "name": "라온시큐어",
+     "ret60": 139.6,
+     "times": 11,
+     "primary": true
+    },
+    {
+     "name": "지니언스",
+     "ret60": 244.0,
+     "times": 11,
+     "primary": true
+    },
+    {
+     "name": "드림시큐리티",
+     "ret60": 32.3,
+     "times": 6,
+     "primary": true
+    },
+    {
+     "name": "아이씨티케이",
+     "ret60": 52.8,
+     "times": 9,
+     "primary": true
+    },
+    {
+     "name": "윈스테크넷",
+     "ret60": 139.7,
+     "times": 7,
+     "primary": true
+    }
+   ],
+   "leader_keep": 0.13
+  },
+  {
+   "theme": "원전·에너지",
+   "score": 0.497,
+   "why": "최근20일 주도 1회 · 미국 짝 +1.5% (연관 약함) · 전날 넥장 +1.8%",
+   "similar": [],
+   "basket": [
+    "오르비텍",
+    "한전기술",
+    "두산에너빌리티",
+    "원일티엔아이",
+    "강원에너지"
+   ],
+   "basket_detail": [
+    {
+     "name": "오르비텍",
+     "ret60": -10.2,
+     "times": 2,
+     "primary": true
+    },
+    {
+     "name": "한전기술",
+     "ret60": -29.5,
+     "times": 2,
+     "primary": true
+    },
+    {
+     "name": "두산에너빌리티",
+     "ret60": -29.5,
+     "times": 2,
+     "primary": true
+    },
+    {
+     "name": "원일티엔아이",
+     "ret60": -12.9,
+     "times": 2,
+     "primary": true
+    },
+    {
+     "name": "강원에너지",
+     "ret60": 0.1,
+     "times": 2,
+     "primary": false
+    }
+   ],
+   "leader_keep": 0.25
   },
   {
    "theme": "AI 소프트웨어",
@@ -1863,8 +1923,8 @@
    "why": "최근20일 주도 5회 · 최근 5일 중 3일 3종목 이상 급등",
    "similar": [
     "디지털자산",
-    "반도체",
-    "환경"
+    "환경",
+    "반도체"
    ],
    "basket": [
     "버넥트",
@@ -1876,31 +1936,31 @@
    "basket_detail": [
     {
      "name": "버넥트",
-     "ret60": 6.7,
+     "ret60": 1.2,
      "times": 4,
      "primary": true
     },
     {
      "name": "안랩",
-     "ret60": 377.6,
+     "ret60": 371.1,
      "times": 4,
      "primary": true
     },
     {
      "name": "휴네시온",
-     "ret60": 75.5,
+     "ret60": 63.6,
      "times": 4,
      "primary": true
     },
     {
      "name": "인티큐브",
-     "ret60": 32.1,
+     "ret60": 35.4,
      "times": 6,
      "primary": true
     },
     {
      "name": "E8",
-     "ret60": -28.0,
+     "ret60": -21.6,
      "times": 4,
      "primary": true
     }
@@ -1910,18 +1970,17 @@
   {
    "theme": "로봇",
    "score": 0.35,
-   "why": "최근20일 주도 7회 · 미국 짝 -1.0% (연관 약함)",
+   "why": "최근20일 주도 7회 · 미국 짝 +0.0% (연관 약함)",
    "similar": [
     "통신장비",
-    "환경",
-    "디지털자산"
+    "환경"
    ],
    "basket": [
     "에이엘로봇",
+    "벡트로보틱스",
     "삼현",
     "빅웨이브로보틱스",
-    "피앤에스로보틱스",
-    "래블업"
+    "피앤에스로보틱스"
    ],
    "basket_detail": [
     {
@@ -1931,27 +1990,27 @@
      "primary": true
     },
     {
+     "name": "벡트로보틱스",
+     "ret60": -26.2,
+     "times": 5,
+     "primary": true
+    },
+    {
      "name": "삼현",
-     "ret60": 49.3,
+     "ret60": 51.4,
      "times": 6,
      "primary": true
     },
     {
      "name": "빅웨이브로보틱스",
-     "ret60": 1.8,
+     "ret60": -1.8,
      "times": 8,
      "primary": true
     },
     {
      "name": "피앤에스로보틱스",
-     "ret60": 10.4,
+     "ret60": 11.5,
      "times": 7,
-     "primary": true
-    },
-    {
-     "name": "래블업",
-     "ret60": 27.0,
-     "times": 4,
      "primary": true
     }
    ],
@@ -1959,8 +2018,8 @@
   },
   {
    "theme": "자동차 부품",
-   "score": 0.35,
-   "why": "최근20일 주도 3회 · 최근 5일 중 5일 3종목 이상 급등 · 전날 7종목 급등",
+   "score": 0.31,
+   "why": "최근20일 주도 3회 · 최근 5일 중 4일 3종목 이상 급등",
    "similar": [
     "수소",
     "환경"
@@ -1975,31 +2034,31 @@
    "basket_detail": [
     {
      "name": "네오오토",
-     "ret60": 43.4,
+     "ret60": 38.4,
      "times": 6,
      "primary": true
     },
     {
      "name": "화신정공",
-     "ret60": 3.5,
+     "ret60": 3.2,
      "times": 4,
      "primary": true
     },
     {
      "name": "우신시스템",
-     "ret60": 21.6,
+     "ret60": 16.5,
      "times": 2,
      "primary": true
     },
     {
      "name": "오리엔트정공",
-     "ret60": -17.0,
+     "ret60": -17.2,
      "times": 2,
      "primary": true
     },
     {
      "name": "그리드위즈",
-     "ret60": -1.6,
+     "ret60": 2.4,
      "times": 2,
      "primary": true
     }
@@ -2007,153 +2066,153 @@
    "leader_keep": 0.06
   },
   {
+   "theme": "반도체",
+   "score": 0.3,
+   "why": "최근20일 주도 1회 · 미국 짝 +1.5% · 일정: 美, 미중 무역 휴전 6개월 연장 발표 · 트럼프 대중 칩 수출제한 법안에 우려 표명 → 엔비디아 +4.4% 반등",
+   "similar": [
+    "AI 소프트웨어",
+    "화장품"
+   ],
+   "basket": [
+    "세미파이브",
+    "아이언디바이스",
+    "오픈엣지테크놀로지",
+    "테스",
+    "윈팩"
+   ],
+   "basket_detail": [
+    {
+     "name": "세미파이브",
+     "ret60": 0.6,
+     "times": 6,
+     "primary": true
+    },
+    {
+     "name": "아이언디바이스",
+     "ret60": -11.3,
+     "times": 5,
+     "primary": true
+    },
+    {
+     "name": "오픈엣지테크놀로지",
+     "ret60": -15.9,
+     "times": 3,
+     "primary": true
+    },
+    {
+     "name": "테스",
+     "ret60": -35.0,
+     "times": 3,
+     "primary": true
+    },
+    {
+     "name": "윈팩",
+     "ret60": -13.1,
+     "times": 3,
+     "primary": true
+    }
+   ],
+   "leader_keep": 0.05
+  },
+  {
    "theme": "디지털자산",
    "score": 0.25,
-   "why": "최근20일 주도 5회 · 미국 짝 +3.4% (연관 약함) · 전날 주도 (2년 기록 이어짐 효과 +12%p)",
+   "why": "최근20일 주도 5회 · 미국 짝 -0.4% (연관 약함)",
    "similar": [
     "환경",
-    "AI 소프트웨어",
-    "로봇"
+    "AI 소프트웨어"
    ],
    "basket": [
     "쿠콘",
     "파수AI",
     "한컴위드",
     "한국전자인증",
-    "유수홀딩스"
+    "누리플렉스"
    ],
    "basket_detail": [
     {
      "name": "쿠콘",
-     "ret60": 23.2,
+     "ret60": 17.7,
      "times": 4,
      "primary": true
     },
     {
      "name": "파수AI",
-     "ret60": 215.3,
+     "ret60": 194.7,
      "times": 4,
      "primary": true
     },
     {
      "name": "한컴위드",
-     "ret60": 72.1,
+     "ret60": 65.2,
      "times": 4,
      "primary": true
     },
     {
      "name": "한국전자인증",
-     "ret60": 54.7,
+     "ret60": 46.0,
      "times": 4,
      "primary": true
     },
     {
-     "name": "유수홀딩스",
-     "ret60": 91.5,
+     "name": "누리플렉스",
+     "ret60": -42.8,
      "times": 3,
-     "primary": true
-    }
-   ],
-   "leader_keep": 0.08
-  },
-  {
-   "theme": "엔터·미디어",
-   "score": 0.22,
-   "why": "최근20일 주도 2회 · 최근 5일 중 3일 3종목 이상 급등",
-   "similar": [
-    "우선주 급등"
-   ],
-   "basket": [
-    "매드업",
-    "엔키AX",
-    "와이즈버즈",
-    "차이커뮤니케이션",
-    "자이언트스텝"
-   ],
-   "basket_detail": [
-    {
-     "name": "매드업",
-     "ret60": 82.8,
-     "times": 7,
-     "primary": true
-    },
-    {
-     "name": "엔키AX",
-     "ret60": -11.1,
-     "times": 7,
-     "primary": true
-    },
-    {
-     "name": "와이즈버즈",
-     "ret60": 147.7,
-     "times": 6,
-     "primary": true
-    },
-    {
-     "name": "차이커뮤니케이션",
-     "ret60": -8.2,
-     "times": 9,
-     "primary": true
-    },
-    {
-     "name": "자이언트스텝",
-     "ret60": 78.1,
-     "times": 7,
-     "primary": true
-    }
-   ],
-   "leader_keep": 0.12
-  },
-  {
-   "theme": "스마트폰 부품",
-   "score": 0.12,
-   "why": "최근20일 주도 0회 · 미국 짝 -0.1% (연관 약함) · 최근 5일 중 3일 3종목 이상 급등 · 전날 5종목 급등",
-   "similar": [],
-   "basket": [
-    "웰킵스하이텍",
-    "엑스플러스",
-    "앤디포스",
-    "자화전자",
-    "MSDI"
-   ],
-   "basket_detail": [
-    {
-     "name": "웰킵스하이텍",
-     "ret60": 26.4,
-     "times": 3,
-     "primary": true
-    },
-    {
-     "name": "엑스플러스",
-     "ret60": -33.4,
-     "times": 6,
-     "primary": true
-    },
-    {
-     "name": "앤디포스",
-     "ret60": -42.0,
-     "times": 5,
-     "primary": true
-    },
-    {
-     "name": "자화전자",
-     "ret60": -4.4,
-     "times": 3,
-     "primary": true
-    },
-    {
-     "name": "MSDI",
-     "ret60": -13.8,
-     "times": 4,
      "primary": true
     }
    ],
    "leader_keep": 0.07
   },
   {
+   "theme": "스마트폰 부품",
+   "score": 0.16,
+   "why": "최근20일 주도 0회 · 미국 짝 +0.3% (연관 약함) · 최근 5일 중 4일 3종목 이상 급등",
+   "similar": [],
+   "basket": [
+    "신화콘텍",
+    "웰킵스하이텍",
+    "엑스플러스",
+    "앤디포스",
+    "와이엠티"
+   ],
+   "basket_detail": [
+    {
+     "name": "신화콘텍",
+     "ret60": 14.6,
+     "times": 3,
+     "primary": true
+    },
+    {
+     "name": "웰킵스하이텍",
+     "ret60": 22.2,
+     "times": 3,
+     "primary": true
+    },
+    {
+     "name": "엑스플러스",
+     "ret60": -27.4,
+     "times": 6,
+     "primary": true
+    },
+    {
+     "name": "앤디포스",
+     "ret60": -45.4,
+     "times": 5,
+     "primary": true
+    },
+    {
+     "name": "와이엠티",
+     "ret60": -8.9,
+     "times": 4,
+     "primary": true
+    }
+   ],
+   "leader_keep": 0.09
+  },
+  {
    "theme": "전력기기·전선",
    "score": 0.1,
-   "why": "최근20일 주도 2회 · 미국 짝 -4.0% (연관 약함)",
+   "why": "최근20일 주도 2회 · 미국 짝 +2.3% (연관 약함)",
    "similar": [],
    "basket": [
     "효성중공업",
@@ -2165,82 +2224,36 @@
    "basket_detail": [
     {
      "name": "효성중공업",
-     "ret60": -24.6,
+     "ret60": -20.5,
      "times": 3,
      "primary": true
     },
     {
      "name": "대원전선우",
-     "ret60": -9.6,
+     "ret60": -6.3,
      "times": 2,
      "primary": true
     },
     {
      "name": "가온전선",
-     "ret60": -29.2,
+     "ret60": -23.1,
      "times": 2,
      "primary": true
     },
     {
      "name": "지투파워",
-     "ret60": -19.4,
+     "ret60": -11.4,
      "times": 2,
      "primary": true
     },
     {
      "name": "대한전선",
-     "ret60": -34.9,
+     "ret60": -29.1,
      "times": 1,
      "primary": false
     }
    ],
    "leader_keep": 0.11
-  },
-  {
-   "theme": "우주항공",
-   "score": 0.1,
-   "why": "최근20일 주도 2회 · 미국 짝 -4.2% (연관 약함) · 전날 주도 (2년 기록 이어짐 효과 +0%p)",
-   "similar": [],
-   "basket": [
-    "하나에어로",
-    "AP위성",
-    "미래에셋벤처투자",
-    "루미르",
-    "컨텍"
-   ],
-   "basket_detail": [
-    {
-     "name": "하나에어로",
-     "ret60": 42.7,
-     "times": 5,
-     "primary": true
-    },
-    {
-     "name": "AP위성",
-     "ret60": 49.2,
-     "times": 6,
-     "primary": true
-    },
-    {
-     "name": "미래에셋벤처투자",
-     "ret60": 21.8,
-     "times": 3,
-     "primary": true
-    },
-    {
-     "name": "루미르",
-     "ret60": -6.3,
-     "times": 3,
-     "primary": true
-    },
-    {
-     "name": "컨텍",
-     "ret60": 27.3,
-     "times": 5,
-     "primary": true
-    }
-   ],
-   "leader_keep": 0.21
   }
  ]
 }
