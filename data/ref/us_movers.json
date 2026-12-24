@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:01:42+09:00",
+ "updated": "2026-12-24T10:39:20+09:00",
  "gainers": [
   {
    "sym": "SA",
@@ -212,6 +212,12 @@
    "cap_b": 7.5
   },
   {
+   "sym": "USAR",
+   "name": "USA Rare Earth, Inc.",
+   "chg": 4.3,
+   "cap_b": 2.2
+  },
+  {
    "sym": "NVDA",
    "name": "NVIDIA Corporation",
    "chg": 4.36,
@@ -234,12 +240,6 @@
    "name": "Core Scientific, Inc.",
    "chg": 4.12,
    "cap_b": 3.7
-  },
-  {
-   "sym": "LULU",
-   "name": "lululemon athletica inc.",
-   "chg": 4.1,
-   "cap_b": 10.3
   }
  ],
  "losers": [
@@ -366,20 +366,6 @@
  ],
  "watch": [
   {
-   "sym": "USAR",
-   "name": "USA 레어어스",
-   "group": "비철금속",
-   "date": "2026-12-23",
-   "chg": 11.92
-  },
-  {
-   "sym": "MP",
-   "name": "MP머티리얼즈",
-   "group": "비철금속",
-   "date": "2026-12-23",
-   "chg": 11.86
-  },
-  {
    "sym": "COHR",
    "name": "코히런트",
    "group": "광통신",
@@ -408,11 +394,18 @@
    "chg": 4.36
   },
   {
+   "sym": "USAR",
+   "name": "USA 레어어스",
+   "group": "비철금속",
+   "date": "2026-12-23",
+   "chg": 4.3
+  },
+  {
    "sym": "CL=F",
    "name": "WTI",
    "group": "정유·화학",
    "date": "2026-12-23",
-   "chg": -3.66
+   "chg": -3.68
   },
   {
    "sym": "SPCX",
