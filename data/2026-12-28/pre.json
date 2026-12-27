@@ -1,0 +1,235 @@
+{
+ "date": "2026-12-28",
+ "status": "open",
+ "source": "naver-finance",
+ "time": "08:31",
+ "base_day": "2026-12-24",
+ "rule": "NXT 프리마켓 가격이 전 거래일 KRX 종가 대비 3.0% 이상",
+ "sessions": {
+  "PRE_MARKET": 597
+ },
+ "traded": 597,
+ "stocks": [
+  {
+   "code": "095500",
+   "name": "미래나노텍",
+   "market": "KOSDAQ",
+   "base": 5400.0,
+   "price": 6390.0,
+   "chg": 18.33,
+   "eok": 192.9,
+   "vol": 3033330.0
+  },
+  {
+   "code": "114190",
+   "name": "강원에너지",
+   "market": "KOSDAQ",
+   "base": 7260.0,
+   "price": 8130.0,
+   "chg": 11.98,
+   "eok": 216.4,
+   "vol": 2592307.0
+  },
+  {
+   "code": "229640",
+   "name": "LS에코에너지",
+   "market": "KOSPI",
+   "base": 44400.0,
+   "price": 49250.0,
+   "chg": 10.92,
+   "eok": 859.2,
+   "vol": 1733012.0
+  },
+  {
+   "code": "009520",
+   "name": "포스코엠텍",
+   "market": "KOSDAQ",
+   "base": 11350.0,
+   "price": 12280.0,
+   "chg": 8.19,
+   "eok": 166.4,
+   "vol": 1327504.0
+  },
+  {
+   "code": "445680",
+   "name": "큐리옥스바이오시스템즈",
+   "market": "KOSDAQ",
+   "base": 54800.0,
+   "price": 59000.0,
+   "chg": 7.66,
+   "eok": 37.6,
+   "vol": 64798.0
+  },
+  {
+   "code": "272290",
+   "name": "이녹스첨단소재",
+   "market": "KOSDAQ",
+   "base": 14360.0,
+   "price": 15210.0,
+   "chg": 5.92,
+   "eok": 104.3,
+   "vol": 680735.0
+  },
+  {
+   "code": "468530",
+   "name": "프로티나",
+   "market": "KOSDAQ",
+   "base": 95500.0,
+   "price": 100400.0,
+   "chg": 5.13,
+   "eok": 66.4,
+   "vol": 66545.0
+  },
+  {
+   "code": "466100",
+   "name": "클로봇",
+   "market": "KOSDAQ",
+   "base": 24350.0,
+   "price": 25600.0,
+   "chg": 5.13,
+   "eok": 129.8,
+   "vol": 504440.0
+  },
+  {
+   "code": "108490",
+   "name": "로보티즈",
+   "market": "KOSDAQ",
+   "base": 265500.0,
+   "price": 276500.0,
+   "chg": 4.14,
+   "eok": 363.2,
+   "vol": 131900.0
+  },
+  {
+   "code": "494120",
+   "name": "큐리오시스",
+   "market": "KOSDAQ",
+   "base": 26000.0,
+   "price": 27050.0,
+   "chg": 4.04,
+   "eok": 17.3,
+   "vol": 64870.0
+  },
+  {
+   "code": "475400",
+   "name": "씨메스로보틱스",
+   "market": "KOSDAQ",
+   "base": 25400.0,
+   "price": 26400.0,
+   "chg": 3.94,
+   "eok": 44.3,
+   "vol": 166466.0
+  },
+  {
+   "code": "108380",
+   "name": "대양전기공업",
+   "market": "KOSDAQ",
+   "base": 17560.0,
+   "price": 18150.0,
+   "chg": 3.36,
+   "eok": 6.9,
+   "vol": 37487.0
+  },
+  {
+   "code": "394800",
+   "name": "쓰리빌리언",
+   "market": "KOSDAQ",
+   "base": 11020.0,
+   "price": 11380.0,
+   "chg": 3.27,
+   "eok": 10.1,
+   "vol": 89289.0
+  },
+  {
+   "code": "016800",
+   "name": "퍼시스",
+   "market": "KOSPI",
+   "base": 27700.0,
+   "price": 28600.0,
+   "chg": 3.25,
+   "eok": 0.0,
+   "vol": 24.0
+  },
+  {
+   "code": "376900",
+   "name": "로킷헬스케어",
+   "market": "KOSDAQ",
+   "base": 21800.0,
+   "price": 22500.0,
+   "chg": 3.21,
+   "eok": 14.7,
+   "vol": 65700.0
+  },
+  {
+   "code": "475960",
+   "name": "토모큐브",
+   "market": "KOSDAQ",
+   "base": 42650.0,
+   "price": 44000.0,
+   "chg": 3.17,
+   "eok": 9.9,
+   "vol": 22448.0
+  }
+ ],
+ "down": [
+  {
+   "code": "025320",
+   "name": "시노펙스",
+   "market": "KOSDAQ",
+   "base": 3100.0,
+   "price": 2990.0,
+   "chg": -3.55,
+   "eok": 7.2,
+   "vol": 238162.0
+  },
+  {
+   "code": "031980",
+   "name": "피에스케이홀딩스",
+   "market": "KOSDAQ",
+   "base": 157700.0,
+   "price": 152200.0,
+   "chg": -3.49,
+   "eok": 13.3,
+   "vol": 8715.0
+  },
+  {
+   "code": "089970",
+   "name": "브이엠",
+   "market": "KOSDAQ",
+   "base": 35400.0,
+   "price": 34250.0,
+   "chg": -3.25,
+   "eok": 10.9,
+   "vol": 31663.0
+  }
+ ],
+ "sample": {
+  "tradingSessionType": "PRE_MARKET",
+  "overMarketStatus": "OPEN",
+  "overPrice": "20,000",
+  "openPrice": "19,810",
+  "highPrice": "20,400",
+  "lowPrice": "19,620",
+  "compareToPreviousPrice": {
+   "code": "2",
+   "text": "상승",
+   "name": "RISING"
+  },
+  "compareToPreviousClosePrice": "100",
+  "fluctuationsRatio": "0.50",
+  "localTradedAt": "2026-12-28T08:30:49.137458+09:00",
+  "tradeStopType": {
+   "code": "1",
+   "text": "운영.Trading",
+   "name": "TRADING"
+  },
+  "tradableStatus": "tradable",
+  "tradableStatusCode": "ok",
+  "tradableStatusUpdatedAt": "2026-12-28T07:10:16.706+09:00",
+  "accumulatedTradingVolume": "1,272,972",
+  "accumulatedTradingValue": "255억",
+  "accumulatedTradingVolumeRaw": "1272972",
+  "accumulatedTradingValueRaw": "25476000000"
+ },
+ "generatedAt": "2026-12-28T08:31:49+09:00"
+}
