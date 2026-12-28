@@ -1375,6 +1375,28 @@
    "weight": 0.3,
    "src": "https://www.cna.com.tw/news/aopl/202612250127.aspx",
    "catalyst": "customs_hack"
+  },
+  {
+   "date": "2026-12-29",
+   "themes": [
+    "보안"
+   ],
+   "kind": "해외 사건",
+   "what": "中 AI 해킹으로 제3자 결제기관 50여곳 은행 연동망 뚫려 수억원 피해(차이신) — 中 사이버보안주 강세, 中 국유은행 보안예산 최대 15% 증액",
+   "weight": 0.3,
+   "src": "https://www.newspim.com/news/view/20261228000506",
+   "catalyst": "cn_ai_hack"
+  },
+  {
+   "date": "2026-12-29",
+   "themes": [
+    "방산"
+   ],
+   "kind": "해외 사건",
+   "what": "美, 쿠바 정밀 공습 — 안전자산 선호",
+   "weight": 0.3,
+   "src": "https://www.g-enews.com/article/World/2026/12/202612290639174695e250e8e188_1",
+   "catalyst": "us_cuba"
   }
  ]
 }
