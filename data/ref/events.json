@@ -1397,6 +1397,39 @@
    "weight": 0.3,
    "src": "https://www.g-enews.com/article/World/2026/12/202612290639174695e250e8e188_1",
    "catalyst": "us_cuba"
+  },
+  {
+   "date": "2026-12-30",
+   "themes": [
+    "보안"
+   ],
+   "kind": "해외 사건",
+   "what": "구글, 성탄 연휴 해커가 제미나이 모델 2종 코드 사본 탈취 공개",
+   "weight": 0.3,
+   "src": "https://www.blockmedia.co.kr/archives/1184893",
+   "catalyst": "google_hack"
+  },
+  {
+   "date": "2026-12-29",
+   "themes": [
+    "태양광"
+   ],
+   "kind": "정책",
+   "what": "(복기 기록) 정부 태양광 보급 확대·전력망 확충 계획 + 中 태양광 구조조정",
+   "weight": 0,
+   "src": "https://www.newspim.com/news/view/20261229000817",
+   "catalyst": "kr_solar"
+  },
+  {
+   "date": "2026-12-30",
+   "themes": [
+    "태양광"
+   ],
+   "kind": "정책",
+   "what": "정부 태양광 보급·전력망 확충 계획 이틀째(같은 재료)",
+   "weight": 0.5,
+   "src": "https://www.newspim.com/news/view/20261229000817",
+   "catalyst": "kr_solar"
   }
  ]
 }
